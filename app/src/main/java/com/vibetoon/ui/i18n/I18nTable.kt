@@ -3958,6 +3958,17 @@ private fun ids9(): Array<Pair<String, Int>> = arrayOf(
     "Эффекты группы применены ко всему кадру" to R.string.ui_the_effect_group_was_applied_to_the__2,
     "Не применять эффекты" to R.string.ui_do_not_apply_effects,
     "Применять эффекты" to R.string.ui_apply_effects,
+    "О приложении" to R.string.ui_about,
+    "Неофициальная изменённая версия" to R.string.ui_unofficial_modified_version,
+    "На основе VibeToon авторов hochykvasik и wsplrt." to R.string.ui_based_on_vibetoon_by_hochykvasik_and,
+    "Исходные проекты" to R.string.ui_original_projects,
+    "VibeToon для Android" to R.string.ui_vibetoon_for_android,
+    "VibeToon для Windows" to R.string.ui_vibetoon_for_windows,
+    "Доработки этой версии" to R.string.ui_changes_in_this_version,
+    "Доработки интерфейса и сохранения подготовил kraychyk." to R.string.ui_interface_and_save_improvements_by_k,
+    "Лицензия и уведомления" to R.string.ui_license_and_notices,
+    "Исходная лицензия и уведомления о сторонних компонентах сохранены в репозитории." to R.string.ui_the_original_license_and_third_party,
+    "Не удалось открыть ссылку" to R.string.ui_could_not_open_the_link,
 )
 
 private fun templates0(): Array<Pair<String, Int>> = arrayOf(
@@ -4402,6 +4413,7 @@ private fun templates1(): Array<Pair<String, Int>> = arrayOf(
     "^Задач:\\ (.+?)\$" to R.string.ui_tasks,
     "^Флажок\\ (.+?)\$" to R.string.ui_flag,
     "^Физика\\ (.+?)\$" to R.string.ui_physics_3,
+    "^Версия\\ (.+?)\$" to R.string.ui_version,
     "^Кость\\ (.+?)\$" to R.string.ui_bone_2,
     "^Слой:\\ (.+?)\$" to R.string.ui_layer,
     "^(.+?)\\ копия\$" to R.string.ui_copy_3,
@@ -4423,7 +4435,7 @@ private fun templates1(): Array<Pair<String, Int>> = arrayOf(
 )
 
 /** Таблица «русский текст интерфейса -> ресурс строки». Текст в коде остаётся русским (он же ключ), перевод берётся из strings.xml. Генерируется tools/i18n/gen.py. */
-val I18N_IDS: Map<String, Int> = LinkedHashMap<String, Int>(7856).apply {
+val I18N_IDS: Map<String, Int> = LinkedHashMap<String, Int>(7878).apply {
     for (chunk in arrayOf(ids0(), ids1(), ids2(), ids3(), ids4(), ids5(), ids6(), ids7(), ids8(), ids9())) for ((ru, id) in chunk) put(ru, id)
 }
 

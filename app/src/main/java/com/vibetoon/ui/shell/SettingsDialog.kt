@@ -185,12 +185,18 @@ fun SettingsDialog(vm: MainViewModel?, onDismiss: () -> Unit) {
             notify(if (text != null && appSt.importBackup(text)) "Настройки восстановлены из копии" else "Это не файл настроек VibeToon")
         }
     }
+    var showAbout by rememberSaveable { mutableStateOf(false) }
     var canvasDialog by remember { mutableStateOf(0) }
     if (vm != null && canvasDialog != 0) com.vibetoon.ui.CanvasDialog(vm, canvasDialog == 2) { canvasDialog = 0 }
     // спринт 41: адаптивное окно - по высоте экрана телефона/планшета, вкладки сверху, список прокручивается
     com.vibetoon.ui.shell.AdaptiveDialog(
         onDismissRequest = onDismiss, title = "Настройки", maxWidth = 720.dp, scrollable = false,
-        buttons = { androidx.compose.material3.Button(onDismiss) { Text("Готово") } }
+        buttons = {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = { showAbout = true }) { Text("О приложении") }
+                androidx.compose.material3.Button(onDismiss) { Text("Готово") }
+            }
+        }
     ) {
             Column(Modifier.weight(1f, fill = false)) {
                 com.vibetoon.ui.shell.SafeScrollableTabRow(selectedTabIndex = tab, tabCount = TABS.size, edgePadding = 0.dp) {
@@ -418,6 +424,7 @@ fun SettingsDialog(vm: MainViewModel?, onDismiss: () -> Unit) {
                 }
             }
     }
+    if (showAbout) AboutAppDialog { showAbout = false }
 }
 
 /** 0.8.40: единая сводка по памяти текстур GPU (занято / бюджет / потолок / формы символов / Play). */

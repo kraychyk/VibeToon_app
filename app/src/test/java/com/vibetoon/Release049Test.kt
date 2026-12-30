@@ -292,7 +292,7 @@ class Release049Test {
 
     private fun file(p: String): File = listOf(File(p), File("app/$p")).first { it.exists() }
     private fun res(dir: String): Map<String, String> =
-        Regex("""<string name="([^"]+)">(.*?)</string>""", RegexOption.DOT_MATCHES_ALL).findAll(file("src/main/res/$dir/strings.xml").readText())
+        Regex("""<string name="([^"]+)"[^>]*>(.*?)</string>""", RegexOption.DOT_MATCHES_ALL).findAll(file("src/main/res/$dir/strings.xml").readText())
             .associate { it.groupValues[2].let { v -> it.groupValues[1] to v } }
     private fun tr(ru: String): Map<String, String> {
         val base = res("values"); val key = base.entries.firstOrNull { it.value == ru }?.key

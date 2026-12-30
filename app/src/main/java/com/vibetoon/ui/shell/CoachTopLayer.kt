@@ -49,6 +49,8 @@ internal fun CoachTopLayer(x: Int, y: Int, w: Int, h: Int, touchable: Boolean, c
         }
     }
     val wm = remember { host.context.getSystemService(WindowManager::class.java) }
+    // TYPE_APPLICATION_ABOVE_SUB_PANEL (1005) отсутствует в списке Lint. Обычная панель перекрыла бы урок.
+    @Suppress("WrongConstant")
     val params = remember {
         WindowManager.LayoutParams().apply {
             type = CoachLayer.WINDOW_TYPE

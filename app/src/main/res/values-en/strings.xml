@@ -668,7 +668,7 @@
     <string name="ui_nodes">Nodes: {}</string>
     <string name="ui_node">Node {}</string>
     <string name="ui_double_tap_the_line_for_a_new_node_l">Double-tap the line for a new node, long-press a node to delete it. Drag a node and the red (In) / blue (Out) handles: that is how S-curves, springs and falloff are made. Time → right, value ↑ up.</string>
-    <string name="ui_opacity">Opacity: {}%</string>
+    <string name="ui_opacity" formatted="false">Opacity: {}%</string>
     <string name="ui_red_is_the_previous_drawing_green_is">Red is the previous drawing, green is the next. Works on an image layer with frames (the “Add empty frame” button).</string>
     <string name="ui_selected">Selected: {}</string>
     <string name="ui_total_frames_up_to">Total frames (up to {})</string>
@@ -1047,16 +1047,16 @@
     <string name="ui_where_to_find_precipitation">Where to find precipitation</string>
     <string name="ui_select_a_layer_open_properties_effec">Select a layer, open Properties → Effects and tap Effect library: the Precipitation card is in the Weather group.</string>
     <string name="ui_type_and_motion">Type and motion</string>
-    <string name="ui_precipitation_type_is_rain_snow_or_h">Precipitation type is rain, snow or hail. Speed, %, Amount, %, Length, % and Wind, ° change the picture; Opacity, % and Color set the tone.</string>
+    <string name="ui_precipitation_type_is_rain_snow_or_h" formatted="false">Precipitation type is rain, snow or hail. Speed, %, Amount, %, Length, % and Wind, ° change the picture; Opacity, % and Color set the tone.</string>
     <string name="ui_first_parameter_of_the_precipitation">first parameter of the Precipitation card</string>
     <string name="ui_pause_scrubbing_and_export_give_the_">Pause, scrubbing and export give the same frame: precipitation is computed from time. In preview, when resources are short, particles are drawn in two depth layers; export is always full quality.</string>
     <string name="ui_precipitation">Precipitation</string>
     <string name="ui_precipitation_type">Precipitation type</string>
-    <string name="ui_speed_2">Speed, %</string>
-    <string name="ui_amount_2">Amount, %</string>
-    <string name="ui_length_2">Length, %</string>
+    <string name="ui_speed_2" formatted="false">Speed, %</string>
+    <string name="ui_amount_2" formatted="false">Amount, %</string>
+    <string name="ui_length_2" formatted="false">Length, %</string>
     <string name="ui_wind">Wind, °</string>
-    <string name="ui_opacity_3">Opacity, %</string>
+    <string name="ui_opacity_3" formatted="false">Opacity, %</string>
     <string name="ui_rain">Rain</string>
     <string name="ui_snow">Snow</string>
     <string name="ui_hail">Hail</string>
@@ -1256,7 +1256,7 @@
     <string name="ui_loop_without_keys_inner_animation_re">Loop without keys (inner animation repeats)</string>
     <string name="ui_frame_1_hold">frame 1 (Hold)</string>
     <string name="ui_looping">looping</string>
-    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer">Frame (UI): avg {} / p95 {} ms · GL: {} ms · slow {}% · layers {}, off-screen {} · FX scissored {}, passes {}, cached {} · groups cached {} · drawings cached {}%</string>
+    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer" formatted="false">Frame (UI): avg {} / p95 {} ms · GL: {} ms · slow {}% · layers {}, off-screen {} · FX scissored {}, passes {}, cached {} · groups cached {} · drawings cached {}%</string>
     <string name="ui_from_frame_hold">“{}” from frame {} (Hold)</string>
     <string name="ui_markers_not_moved_layer_already_has_">Markers not moved: layer “{}” already has another drawing on the target frame</string>
     <string name="ui_markers_mirrored_their_forms_swapped">Markers mirrored: their forms swapped places with them</string>
@@ -1412,7 +1412,7 @@
     <string name="ui_sound_2">Sound…</string>
     <string name="ui_could_not_add_sound_the_video_was_sa">Could not add sound - the video was saved without sound</string>
     <string name="ui_with_sound_aac_stereo_44_1_khz">With sound: AAC, stereo 44.1 kHz</string>
-    <string name="ui_mixing_and_encoding_sound">Mixing and encoding sound: {}%</string>
+    <string name="ui_mixing_and_encoding_sound" formatted="false">Mixing and encoding sound: {}%</string>
     <string name="ui_imported_images_are_downscaled_to_th">Imported images are downscaled to the canvas\'s long side (512-2048 px): less memory and smaller project files; videos are unchanged</string>
     <string name="ui_tool_panel_shown">Tool panel shown</string>
     <string name="ui_tool_panel_hidden_tap_the_tool_again">Tool panel hidden: tap the tool again to bring it back</string>
@@ -1497,7 +1497,7 @@
     <string name="ui_the_node_s_handles_are_independent_e">The node’s handles are independent: each moves on its own</string>
     <string name="ui_the_node_s_handles_are_linked_the_se">The node’s handles are linked: the second one is opposite the first again</string>
     <string name="ui_while_editing_a_symbol_main_scene_la">While editing a symbol, main scene layers are shown semi-transparent around it, aligned to the instance; they can’t be selected and aren’t exported</string>
-    <string name="ui_how_visible_the_main_scene_is_around">How visible the main scene is around the open symbol (5–100%)</string>
+    <string name="ui_how_visible_the_main_scene_is_around" formatted="false">How visible the main scene is around the open symbol (5–100%)</string>
     <string name="ui_video_as_symbol">Video as Symbol</string>
     <string name="ui_video_trimmed_to_frames_more_cannot_">Video trimmed to {} frames (more cannot be imported at once)</string>
     <string name="ui_video_frames_imported_as_symbol_symb">Video ({} frames) imported as symbol “Symbol {}”: it plays in a loop</string>
@@ -1765,8 +1765,8 @@
     <string name="ui_reset_guides">Reset guides</string>
     <string name="ui_numeric_transform">Numeric transform</string>
     <string name="ui_values_are_applied_on_top_of_the_box">Values are applied on top of the box relative to the pivot point</string>
-    <string name="ui_width_2">Width, %</string>
-    <string name="ui_height_2">Height, %</string>
+    <string name="ui_width_2" formatted="false">Width, %</string>
+    <string name="ui_height_2" formatted="false">Height, %</string>
     <string name="ui_rotation_2">Rotation, °</string>
     <string name="ui_skew_x">Skew X, °</string>
     <string name="ui_skew_y">Skew Y, °</string>
@@ -1774,7 +1774,7 @@
     <string name="ui_offset_y_px">Offset Y, px</string>
     <string name="ui_flip_horizontally">Flip horizontally</string>
     <string name="ui_flip_vertically">Flip vertically</string>
-    <string name="ui_width_and_height_1_800_skew_below_85">Width and height 1–800 %, skew below 85°</string>
+    <string name="ui_width_and_height_1_800_skew_below_85" formatted="false">Width and height 1–800 %, skew below 85°</string>
     <string name="ui_stylus">Stylus</string>
     <string name="ui_stylus_sensitivity">Stylus sensitivity</string>
     <string name="ui_the_curve_maps_pen_pressure_horizont">The curve maps pen pressure (horizontal) to brush pressure (vertical): above the diagonal is softer, below is firmer. Applies to the brush and the eraser</string>
@@ -1786,8 +1786,8 @@
     <string name="ui_pressure_curve_graph">Pressure curve graph</string>
     <string name="ui_drag_a_node_tap_an_empty_spot_to_add">Drag a node; tap an empty spot to add a node; double-tap a node to delete it</string>
     <string name="ui_draw_here_with_the_pen_to_test_press">Draw here with the pen to test pressure</string>
-    <string name="ui_pen_pressure_brush">Pen pressure: {} % → brush: {} %</string>
-    <string name="ui_a_finger_or_a_pen_without_a_pressure">A finger or a pen without a pressure sensor draws at 100 % pressure</string>
+    <string name="ui_pen_pressure_brush" formatted="false">Pen pressure: {} % → brush: {} %</string>
+    <string name="ui_a_finger_or_a_pen_without_a_pressure" formatted="false">A finger or a pen without a pressure sensor draws at 100 % pressure</string>
     <string name="ui_pen_tilt">Pen tilt: {}°</string>
     <string name="ui_pen_tilt_no_data">Pen tilt: no data</string>
     <string name="ui_stabilization">Stabilization: {}</string>
@@ -2009,14 +2009,14 @@
     <string name="ui_thickness">Thickness</string>
     <string name="ui_shading">Shading</string>
     <string name="ui_flat_nib">Flat nib</string>
-    <string name="ui_tilt_strength">Tilt strength: {} %</string>
+    <string name="ui_tilt_strength" formatted="false">Tilt strength: {} %</string>
     <string name="ui_tilt_strength_2">Tilt strength</string>
     <string name="ui_thickness_a_tilted_pen_draws_wider_s">Thickness: a tilted pen draws wider; Shading: wider and lighter, like a pencil on its side; Flat nib: the stamp flattens and turns with the pen direction. Works for the brush, the eraser and vector brushes except “Uniform”</string>
     <string name="ui_no_tilt_sensor_the_brush_draws_uncha">No tilt sensor: the brush draws unchanged</string>
     <string name="ui_pen_tilt_does_not_affect_the_brush_c">Pen tilt {}°: does not affect the brush (choose a mode below)</string>
     <string name="ui_pen_tilt_thickness">Pen tilt {}° → thickness ×{}</string>
-    <string name="ui_pen_tilt_shading_thickness_density">Pen tilt {}° → shading: thickness ×{}, density {} %</string>
-    <string name="ui_pen_tilt_stamp_flattened_to_and_turn">Pen tilt {}° → stamp flattened to {} % and turned with the pen</string>
+    <string name="ui_pen_tilt_shading_thickness_density" formatted="false">Pen tilt {}° → shading: thickness ×{}, density {} %</string>
+    <string name="ui_pen_tilt_stamp_flattened_to_and_turn" formatted="false">Pen tilt {}° → stamp flattened to {} % and turned with the pen</string>
     <string name="ui_uniform">Uniform</string>
     <string name="ui_by_pressure">By pressure</string>
     <string name="ui_ink">Ink</string>
@@ -2039,9 +2039,9 @@
     <string name="ui_longest_duration_at_this_frame_rate">Longest duration at this frame rate: {}</string>
     <string name="ui_import_and_export">Import and export</string>
     <string name="ui_work_continues_in_the_background">Work continues in the background</string>
-    <string name="ui_vibetoon_exporting">VibeToon: exporting {} %</string>
+    <string name="ui_vibetoon_exporting" formatted="false">VibeToon: exporting {} %</string>
     <string name="ui_vibetoon_exporting_2">VibeToon: exporting</string>
-    <string name="ui_vibetoon_importing">VibeToon: importing {} %</string>
+    <string name="ui_vibetoon_importing" formatted="false">VibeToon: importing {} %</string>
     <string name="ui_vibetoon_importing_2">VibeToon: importing</string>
     <string name="ui_vibetoon_background_work">VibeToon: background work</string>
     <string name="ui_preparing_frames">Preparing frames</string>
@@ -2370,7 +2370,7 @@
     <string name="ui_vibetoon_export_cancelled">VibeToon: export cancelled</string>
     <string name="ui_vibetoon_export_interrupted">VibeToon: export interrupted</string>
     <string name="ui_vibetoon_export_failed">VibeToon: export failed</string>
-    <string name="ui_vibetoon_export_waiting">VibeToon: export waiting {} %</string>
+    <string name="ui_vibetoon_export_waiting" formatted="false">VibeToon: export waiting {} %</string>
     <string name="ui_vibetoon_export_waiting_2">VibeToon: export waiting</string>
     <string name="ui_work_is_paused_return_to_vibetoon_to">Work is paused · return to VibeToon to continue</string>
     <string name="ui_saved">Saved: {}</string>
@@ -2612,12 +2612,12 @@
     <string name="ui_landscape">Landscape</string>
     <string name="ui_portrait">Portrait</string>
     <string name="ui_canvas_preview">Canvas preview</string>
-    <string name="ui_ui_scale">UI scale: {}%</string>
+    <string name="ui_ui_scale" formatted="false">UI scale: {}%</string>
     <string name="ui_ui_scale_2">UI scale</string>
-    <string name="ui_tablet_90_to_125">Tablet: 90 to 125%</string>
-    <string name="ui_phone_landscape_80_to_110">Phone, landscape: 80 to 110%</string>
-    <string name="ui_phone_portrait_85_to_120">Phone, portrait: 85 to 120%</string>
-    <string name="ui_currently_applied_more_does_not_fit_">Currently applied: {}% - more does not fit on this screen</string>
+    <string name="ui_tablet_90_to_125" formatted="false">Tablet: 90 to 125%</string>
+    <string name="ui_phone_landscape_80_to_110" formatted="false">Phone, landscape: 80 to 110%</string>
+    <string name="ui_phone_portrait_85_to_120" formatted="false">Phone, portrait: 85 to 120%</string>
+    <string name="ui_currently_applied_more_does_not_fit_" formatted="false">Currently applied: {}% - more does not fit on this screen</string>
     <string name="ui_hide_selection_frame_while_drawing">Hide selection frame while drawing</string>
     <string name="ui_the_yellow_frame_of_the_selected_lay">The yellow frame of the selected layer stays hidden while the brush or eraser is active; selection and history are unchanged</string>
     <string name="ui_lasso_selection">Lasso selection</string>
@@ -2640,7 +2640,7 @@
     <string name="ui_finger_no_pressure_pressure_have_no_">Finger: no pressure - \"Pressure → …\" have no effect; stroke ends taper by \"Start length\" and \"End length\"</string>
     <string name="ui_needs_a_tip_image_choose_image_above">Needs a tip image: \"Choose image…\" above</string>
     <string name="ui_needs_a_pattern_image_choose_image_a">Needs a pattern image: \"Choose image…\" above</string>
-    <string name="ui_the_angle_shows_on_an_image_tip_a_sq">The angle shows on an image tip, a square or a flattened stamp (Aspect ratio below 100%)</string>
+    <string name="ui_the_angle_shows_on_an_image_tip_a_sq" formatted="false">The angle shows on an image tip, a square or a flattened stamp (Aspect ratio below 100%)</string>
     <string name="ui_works_together_with_sideways_positio">Works together with \"Sideways position\"</string>
     <string name="ui_only_a_pen_has_pressure_no_effect_wi">Only a pen has pressure: no effect with a finger</string>
     <string name="ui_a_dual_brush_without_a_pattern_draws">A dual brush without a pattern draws like mono: choose an image on the \"Pattern texture\" tab</string>
@@ -2733,7 +2733,7 @@
     <string name="ui_reset_parameters">Reset parameters</string>
     <string name="ui_liquify_pick_a_layer_and_drag_undo_a">Liquify: pick a layer and drag; undo a stroke with the Undo button</string>
     <string name="ui_overshoot_and_physics">Overshoot and physics</string>
-    <string name="ui_the_value_can_go_above_100_and_below">The value can go above 100 % and below 0 % - that is overshoot and anticipation; the grid is labeled in percent. The “Presets” tab has groups of ready shapes, “Physics” has bounce, elastic, spring and oscillation between two keys: amplitude, frequency and damping are set with sliders, no need to duplicate keys.</string>
+    <string name="ui_the_value_can_go_above_100_and_below" formatted="false">The value can go above 100 % and below 0 % - that is overshoot and anticipation; the grid is labeled in percent. The “Presets” tab has groups of ready shapes, “Physics” has bounce, elastic, spring and oscillation between two keys: amplitude, frequency and damping are set with sliders, no need to duplicate keys.</string>
     <string name="ui_on_a_wide_screen_the_graph_is_on_the">On a wide screen the graph is on the left and the parameters on the right; in phone portrait the parameters are below the graph.</string>
     <string name="ui_brush_eraser_fill_and_symmetry">Brush, eraser, fill and symmetry</string>
     <string name="ui_tap_brush_on_the_left_panel_and_draw">Tap “Brush” on the left panel and draw on the canvas. The “Brush panel” appears above the canvas: size, opacity, hardness and the color circle. The lesson runs in a practice project - feel free to make a mess.</string>
@@ -2846,7 +2846,7 @@
     <string name="ui_open_the_bezier_tab_a_physics_curve_">open the “Bezier” tab; a physics curve has no nodes - tap “Convert to nodes”</string>
     <string name="ui_open_the_graph_window_put_the_playhe">open the graph window: put the playhead on a key ◆ (or select keys) and tap “Curves (Easing)” on the timeline toolbar (on a phone - under “More” ⋮)</string>
     <string name="ui_graph_window">Graph window</string>
-    <string name="ui_in_the_easing_curve_window_the_horiz">In the “Easing curve” window the horizontal axis is time from this key to the next, the vertical axis is the value: 0 % is this key\'s value, 100 % is the next key\'s. The grid is labelled in percent. Quick shapes sit above the tabs: a tap changes the curve at once. Everything applies immediately; “Done” just closes the window.</string>
+    <string name="ui_in_the_easing_curve_window_the_horiz" formatted="false">In the “Easing curve” window the horizontal axis is time from this key to the next, the vertical axis is the value: 0 % is this key\'s value, 100 % is the next key\'s. The grid is labelled in percent. Quick shapes sit above the tabs: a tap changes the curve at once. Everything applies immediately; “Done” just closes the window.</string>
     <string name="ui_graph_2">Graph</string>
     <string name="ui_graph_window_on_the_left_or_at_the_t">graph window: on the left or at the top</string>
     <string name="ui_quick_shapes">Quick shapes</string>
@@ -2858,7 +2858,7 @@
     <string name="ui_x_and_y_fields">X and Y fields</string>
     <string name="ui_graph_window_bezier_tab">graph window, “Bezier” tab</string>
     <string name="ui_overshoot_and_anticipation">Overshoot and anticipation</string>
-    <string name="ui_pull_the_blue_handle_above_100_the_m">Pull the blue handle above 100 % - the motion shoots past the next key and comes back (overshoot); the red one below 0 % - a wind-up before the start (anticipation). The line above the quick shapes shows overshoot and anticipation in percent. While your finger is on the graph the window stays still; after you lift, the grid smoothly widens so the whole curve is visible.</string>
+    <string name="ui_pull_the_blue_handle_above_100_the_m" formatted="false">Pull the blue handle above 100 % - the motion shoots past the next key and comes back (overshoot); the red one below 0 % - a wind-up before the start (anticipation). The line above the quick shapes shows overshoot and anticipation in percent. While your finger is on the graph the window stays still; after you lift, the grid smoothly widens so the whole curve is visible.</string>
     <string name="ui_overshoot_line">Overshoot line</string>
     <string name="ui_graph_window_above_the_quick_shapes">graph window, above the quick shapes</string>
     <string name="ui_a_ready_made_overshoot_is_the_quick_">A ready-made overshoot is the quick shape “Overshoot at end”.</string>
@@ -3056,7 +3056,7 @@
     <string name="ui_erase_2">Erase</string>
     <string name="ui_rename_layer">Rename layer</string>
     <string name="ui_radial_and_eraser_gradient">Radial and eraser gradient</string>
-    <string name="ui_while_gradient_is_on_its_settings_sh">While “Gradient” is on, its settings show above the bottom bar. “Linear” runs the color from where you touch to where you lift. “Radial”: the first touch sets the center, dragging sets the radius. “Erase” erases the drawing from 100% to 0% for a soft fade to transparency. Any gradient stays inside the selection. The lesson turns the gradient on itself.</string>
+    <string name="ui_while_gradient_is_on_its_settings_sh" formatted="false">While “Gradient” is on, its settings show above the bottom bar. “Linear” runs the color from where you touch to where you lift. “Radial”: the first touch sets the center, dragging sets the radius. “Erase” erases the drawing from 100% to 0% for a soft fade to transparency. Any gradient stays inside the selection. The lesson turns the gradient on itself.</string>
     <string name="ui_row_above_the_bottom_drawing_bar">row above the bottom drawing bar</string>
     <string name="ui_gradient_settings_row">gradient settings row</string>
     <string name="ui_long_press_a_layer_row_in_the_layers">Long-press a layer row in the “Layers” panel: the “Layer name” window opens. Type a new name and tap Done - the name changes in the list and in the regular layers tab. Renaming is a separate history step: undo brings back the old name, redo the new one. The lesson opens the panel itself.</string>
@@ -3099,11 +3099,11 @@
     <string name="ui_image_png_jpeg">Image (PNG/JPEG)</string>
     <string name="ui_reference_below_layer">Reference below layer</string>
     <string name="ui_a_new_layer_above_the_selected_one_t">A new layer above the selected one: the image fits the canvas, place it with the “Transform” frame</string>
-    <string name="ui_a_pose_reference_below_the_selected_">A pose reference below the selected layer at 50% opacity: trace it on the layer above</string>
+    <string name="ui_a_pose_reference_below_the_selected_" formatted="false">A pose reference below the selected layer at 50% opacity: trace it on the layer above</string>
     <string name="ui_reference_is_below_the_layer_place_i">Reference “{}” is below the layer: place it with the “Transform” frame, draw on the layer above</string>
     <string name="ui_image_fits_the_canvas_place_it_with_">Image “{}” fits the canvas: place it with the “Transform” frame</string>
     <string name="ui_image_and_reference">Image and reference</string>
-    <string name="ui_the_menu_in_the_layers_panel_image_p">The ⋮ menu in the “Layers” panel: “Image (PNG/JPEG)” adds a file as a new layer above the selected one, “Reference below layer” puts it underneath at 50% opacity so you can trace a pose. The image fits the canvas and “Transform” turns on right away: move, scale and rotate it with the frame without losing sharpness. One “Undo” removes the insert.</string>
+    <string name="ui_the_menu_in_the_layers_panel_image_p" formatted="false">The ⋮ menu in the “Layers” panel: “Image (PNG/JPEG)” adds a file as a new layer above the selected one, “Reference below layer” puts it underneath at 50% opacity so you can trace a pose. The image fits the canvas and “Transform” turns on right away: move, scale and rotate it with the frame without losing sharpness. One “Undo” removes the insert.</string>
     <string name="ui_layers_panel_on_the_clean_canvas_men">“Layers” panel on the clean canvas, ⋮ menu</string>
     <string name="ui_brush_was_imported_without_its_textu_2">Brush “{}” was imported without its texture: it is neither in the QR code nor on this device, so the dab is round. Load a .vtbrush package with this brush to get the texture</string>
     <string name="ui_no_pressure">No pressure</string>
@@ -3155,9 +3155,9 @@
     <string name="ui_top_bar_next_to_undo_when_a_bone_is_">top bar, next to “Undo” (when a bone is selected)</string>
     <string name="ui_right_panel_layers">right panel “Layers”</string>
     <string name="ui_playback_resolution">Playback resolution</string>
-    <string name="ui_during_play_the_frame_is_drawn_into_">During Play the frame is drawn into a reduced buffer and stretched to the screen - smoother on large canvases and slower devices. “Auto” lowers it to 75% and 50% only if Play falls behind. Pause, drawing and export are always 100%</string>
+    <string name="ui_during_play_the_frame_is_drawn_into_" formatted="false">During Play the frame is drawn into a reduced buffer and stretched to the screen - smoother on large canvases and slower devices. “Auto” lowers it to 75% and 50% only if Play falls behind. Pause, drawing and export are always 100%</string>
     <string name="ui_smooth_play_playback_resolution">Smooth Play: playback resolution</string>
-    <string name="ui_each_drawing_goes_into_gpu_memory_on">Each drawing goes into GPU memory once per Play, so new frames don\'t slow playback down. If Play still stutters, open “Settings”, the “General” tab, and use “Playback resolution”: “Auto” (default) lowers it to 75% and 50% only if Play falls behind. Pause, drawing and export are always at 100%.</string>
+    <string name="ui_each_drawing_goes_into_gpu_memory_on" formatted="false">Each drawing goes into GPU memory once per Play, so new frames don\'t slow playback down. If Play still stutters, open “Settings”, the “General” tab, and use “Playback resolution”: “Auto” (default) lowers it to 75% and 50% only if Play falls behind. Pause, drawing and export are always at 100%.</string>
     <string name="ui_the_layer_isn_t_ready_for_drawing_st">The layer isn\'t ready for drawing: stroke cancelled, try again</string>
     <string name="ui_the_archive_contains_several_project">The archive contains several projects: unzip it and import each project (.tsproj) separately</string>
     <string name="ui_the_file_is_empty_it_probably_didn_t">The file is empty: it probably didn\'t finish downloading from the messenger or cloud. Wait for the download to finish and import again</string>
@@ -3200,7 +3200,7 @@
     <string name="ui_merge_and_lose_the_animation_undo_re">Merge and lose the animation (Undo restores)</string>
     <string name="ui_frame_baked_into_the_new_layer_the_s">Frame baked into the new layer “{}”. The source layers are hidden but unchanged: the animation and other frames are kept (Undo removes the copy)</string>
     <string name="ui_layers_merged_these_layers_cannot_be">Layers merged: {}. These layers cannot be merged into the pixels of the lower one, so the animation froze on the current frame (Undo restores the layers)</string>
-    <string name="ui_play_is_heavy_for_this_device_the_pr">Play is heavy for this device: the preview is lowered to 50%, pause and export stay at full quality. Faster: “Play only the current scene” (the “Scenes” window), fewer layers with effects, “Light during Play” for the onion skin</string>
+    <string name="ui_play_is_heavy_for_this_device_the_pr" formatted="false">Play is heavy for this device: the preview is lowered to 50%, pause and export stay at full quality. Faster: “Play only the current scene” (the “Scenes” window), fewer layers with effects, “Light during Play” for the onion skin</string>
     <string name="ui_play_still_lags_even_with_a_reduced_">Play still lags even with a reduced “Playback resolution”: pause and export stay at full quality. Faster: “Play only the current scene” (the “Scenes” window), fewer layers with effects, “Light during Play” for the onion skin</string>
     <string name="ui_pull_up_following_drawings_when_shor">Pull up following drawings when shortening</string>
     <string name="ui_when_a_drawing_of_a_frame_by_frame_l">When a drawing of a frame-by-frame layer gets shorter (“−”, the frame handle, a group), the following drawings move left into the freed frames; gaps between them are kept. Off: an empty gap stays, as before. Undo reverts it in one step</string>
@@ -3344,7 +3344,7 @@
     <string name="ui_a_physical_keyboard_is_needed_undo_r">A physical keyboard is needed. Undo, redo, copying, cutting and pasting a fragment work together with Ctrl.</string>
     <string name="ui_with_a_keyboard_ctrl_c_ctrl_x_ctrl_v">With a keyboard: Ctrl+C, Ctrl+X, Ctrl+V.</string>
     <string name="ui_above_the_canvas_when_fill_is_on">above the canvas, when “Fill” is on</string>
-    <string name="ui_s_2">{} %/s</string>
+    <string name="ui_s_2" formatted="false">{} %/s</string>
     <string name="ui_font_library">Font library</string>
     <string name="ui_as_a_block">As a block</string>
     <string name="ui_turn_on_path_brush_and_swipe_a_finge">Turn on “Path brush” and swipe a finger or stylus across the canvas</string>
@@ -3405,11 +3405,11 @@
     <string name="ui_by_direction">By direction</string>
     <string name="ui_in_a_line">In a line</string>
     <string name="ui_shape_rotation">Shape rotation, °</string>
-    <string name="ui_position_3">Position, %</string>
+    <string name="ui_position_3" formatted="false">Position, %</string>
     <string name="ui_a_semi_transparent_trail_of_previous">A semi-transparent trail of previous frames, for tweens and frame-by-frame; “Tint” colors the trail</string>
     <string name="ui_appear">Appear</string>
     <string name="ui_drawing_progress">Drawing Progress</string>
-    <string name="ui_progress">Progress, %</string>
+    <string name="ui_progress" formatted="false">Progress, %</string>
     <string name="ui_path_and_time">Path and time</string>
     <string name="ui_rainbow">Rainbow</string>
     <string name="ui_duplicates_the_drawing_in_a_circle_r">Duplicates the drawing: in a circle (radial repeat, “Angle” is the arc), in a line, along a wave or in a grid; keys on “Phase” make the copies run</string>
@@ -3439,7 +3439,7 @@
     <string name="ui_step_frames">Step, frames</string>
     <string name="ui_sweep_width">Sweep width</string>
     <string name="ui_width_px">Width, px</string>
-    <string name="ui_speed_s_2">Speed, %/s</string>
+    <string name="ui_speed_s_2" formatted="false">Speed, %/s</string>
     <string name="ui_group_selected_the_mesh_belongs_to_l">Group selected: the mesh belongs to layer “{}”</string>
     <string name="ui_go_to_meshed_layer">Go to meshed layer</string>
     <string name="ui_choose_a_path_layer">Choose a Path layer</string>
@@ -3471,7 +3471,7 @@
     <string name="ui_choose_custom_path_and_turn_on_path_">Choose Custom path and turn on Path brush, then draw on the canvas with a finger or stylus: the text follows the drawn line. While the brush is on, canvas touches only draw the path: the layer does not move and no other layer gets selected. Ending near the start closes the path; Closed toggles it manually.</string>
     <string name="ui_text_on_a_path_is_selected_by_tappin">Text on a path is selected by tapping its letters (or near them): empty space inside a large path passes the tap to the layers below.</string>
     <string name="ui_position_speed_and_anchor">Position, speed and anchor</string>
-    <string name="ui_position_on_path_shifts_the_text_alo">Position on path shifts the text along the path in percent; Speed along path moves it by itself during playback (%/s). Anchor is the Start, Center or End of the line. Per letter places each letter on the path, As a block places the whole line; Along tangent turns the letters along the line, Reverse direction runs the text the other way.</string>
+    <string name="ui_position_on_path_shifts_the_text_alo" formatted="false">Position on path shifts the text along the path in percent; Speed along path moves it by itself during playback (%/s). Anchor is the Start, Center or End of the line. Per letter places each letter on the path, As a block places the whole line; Along tangent turns the letters along the line, Reverse direction runs the text the other way.</string>
     <string name="ui_text_parameter_keys">Text parameter keys</string>
     <string name="ui_under_arc_bend_position_on_path_and_">Under Arc bend, Position on path and the Shake effect parameters there is ◆ Add key: a key on the current frame with the parameter value; ◇ Delete key removes it. The hint “An edit will set a key on this frame” means the parameter already has keys and any edit becomes a key at once. Between keys the value changes smoothly, like a transform.</string>
     <string name="ui_text_effects_are_grouped_appear_type">Text effects are grouped: Appear (Typewriter (by letter), Character randomizer), Numbers and time (Counter / timecode), Motion (Shake), Shape and path (Text on a path and contour), Font weight (Font weight). Tapping a card turns the effect on; its parameters are under the card. Effects combine: for example, a typewriter on a path.</string>
@@ -3482,7 +3482,7 @@
     <string name="ui_move_along_path_frame_echo_and_effec">Move Along Path, Frame Echo and effect keys</string>
     <string name="ui_where_the_effects_are">Where the effects are</string>
     <string name="ui_select_a_layer_open_properties_effec_2">Select a layer, open Properties → Effects and add an effect from the Path and time group: Move Along Path, Frame Echo, Time Quantization. The effects work on images, drawings and frame-by-frame layers, text, PSD layers, groups and symbol instances.</string>
-    <string name="ui_shape_is_circle_oval_rectangle_strai">Shape is Circle, Oval, Rectangle, Straight line, Arc or Custom path. The layer moves along the shape from where it is; Position, % and Speed, %/s are animated with keys. The dashed line on the canvas shows the path; during Play it stays visible while the setting “Effect paths during playback” is on.</string>
+    <string name="ui_shape_is_circle_oval_rectangle_strai" formatted="false">Shape is Circle, Oval, Rectangle, Straight line, Arc or Custom path. The layer moves along the shape from where it is; Position, % and Speed, %/s are animated with keys. The dashed line on the canvas shows the path; during Play it stays visible while the setting “Effect paths during playback” is on.</string>
     <string name="ui_the_effect_s_custom_path">The effect\'s custom path</string>
     <string name="ui_tap_draw_path_and_draw_on_the_canvas">Tap Draw path and draw on the canvas with a finger: a new path layer appears and the layer moves along it. While drawing, the canvas does not move or stretch the layer and does not select other layers; an accidental tap does not cancel drawing. Cancel drawing turns it off, Detach from path removes the attachment.</string>
     <string name="ui_a_semi_transparent_trail_of_past_fra">A semi-transparent trail of past frames: Repeats, Step, frames, Opacity, Damping and Tint. For a frame-by-frame layer each copy shows the drawing of its frame. For a group or PSD layer the whole content is copied (up to 96 layers in a group): bones, meshes and links inside also repeat the pose of the past frame.</string>
@@ -3574,7 +3574,7 @@
     <string name="ui_reverse_3">Reverse</string>
     <string name="ui_mirror_shape">Mirror shape</string>
     <string name="ui_reset_cycle_settings">Reset cycle settings</string>
-    <string name="ui_balance_50_is_a_symmetric_wave_lower">Balance 50 % is a symmetric wave; lower means a fast rise and a slow fall, higher means the opposite. Phase shift sets where in the cycle the motion starts.</string>
+    <string name="ui_balance_50_is_a_symmetric_wave_lower" formatted="false">Balance 50 % is a symmetric wave; lower means a fast rise and a slow fall, higher means the opposite. Phase shift sets where in the cycle the motion starts.</string>
     <string name="ui_with_a_phase_shift_or_reverse_the_mo">With a phase shift or reverse the motion does not start at the key value: there will be a jump at the key.</string>
     <string name="ui_the_cycle_does_not_end_at_the_next_k">The cycle does not end at the next key\'s value: the value will jump there.</string>
     <string name="ui_key_properties">Key properties</string>
@@ -3586,7 +3586,7 @@
     <string name="ui_bezier_tab_under_the_x_and_y_fields_">“Bezier” tab, under the X and Y fields. With “Linked handles” on, the second handle of a smooth node turns along with the first: an S-curve without a kink. “Smooth” puts the node\'s handles on one straight line, “Corner” removes them - a sharp kink at the node, “Flat” lays them horizontally - the value pauses for a moment (a wave peak).</string>
     <string name="ui_smooth_is_available_for_inner_nodes_">“Smooth” is available for inner nodes; the end nodes only move their handles.</string>
     <string name="ui_cycle_settings">Cycle settings</string>
-    <string name="ui_under_the_loop_mode_are_fine_setting">Under the loop mode are fine settings. “Phase shift” starts the cycle from another point of the wave - identical motions on different layers stop matching. “Balance” 50 % is a symmetric wave; less - a fast rise and slow fall, more - the opposite. “Reverse” plays the cycle backwards, “Mirror shape” flips the wave. “Reset cycle settings” restores the default.</string>
+    <string name="ui_under_the_loop_mode_are_fine_setting" formatted="false">Under the loop mode are fine settings. “Phase shift” starts the cycle from another point of the wave - identical motions on different layers stop matching. “Balance” 50 % is a symmetric wave; less - a fast rise and slow fall, more - the opposite. “Reverse” plays the cycle backwards, “Mirror shape” flips the wave. “Reset cycle settings” restores the default.</string>
     <string name="ui_if_the_motion_starts_or_ends_off_the">If the motion starts or ends off the key value, the window warns about the jump.</string>
     <string name="ui_a_curve_for_each_property">A curve for each property</string>
     <string name="ui_for_a_transform_key_chips_at_the_top">For a transform key, chips at the top of the window: “All properties”, “Position X”, “Position Y”, “Rotation”, “Scale”, “Opacity”. Pick a property: only its curve changes - X smooth, Y with a bounce, each with its own graph. The f(x) mark means the property has its own curve. “All properties” edits the key\'s shared curve.</string>
@@ -3603,7 +3603,7 @@
     <string name="ui_frame_around_the_selection_inside_mo">Frame around the selection: inside moves, corners and sides resize, the circle above the frame rotates; “Apply” or “Cancel”. Touching far away starts a new selection</string>
     <string name="ui_the_selection_is_empty_outline_a_sli">The selection is empty: outline a slightly larger area or zoom in on the canvas</string>
     <string name="ui_cursor_circle_follows_pressure">Cursor circle follows pressure</string>
-    <string name="ui_lighter_pressure_smaller_circle_hard">Lighter pressure - smaller circle, harder - bigger (from 30 % to the full brush size). Turn off to keep the circle the same size</string>
+    <string name="ui_lighter_pressure_smaller_circle_hard" formatted="false">Lighter pressure - smaller circle, harder - bigger (from 30 % to the full brush size). Turn off to keep the circle the same size</string>
     <string name="ui_layer_clip_frames">{} · layer clip: frames {}–{}</string>
     <string name="ui_protect_clips_from_accidental_touche">Protect clips from accidental touches</string>
     <string name="ui_clip_edges_and_clip_moving_respond_o">Clip edges and clip moving respond only after a short hold of the finger in place (with a vibration); a quick swipe scrolls the timeline and does not change the length. Off - an edge follows a horizontal drag right away. Vertical scrolling never changes the length</string>
@@ -3613,7 +3613,7 @@
     <string name="ui_camera_position">Camera position</string>
     <string name="ui_select_the_camera_layer_in_the_list_">Select the camera layer in the list and change X and Y on the “Properties” tab. When the camera moves right, the scene in the frame moves left; when it moves up, the scene moves down. That is expected: the scene stays still, the view moves.</string>
     <string name="ui_zoom_and_rotation">Zoom and rotation</string>
-    <string name="ui_scale_x_is_the_camera_zoom_100_is_th">Scale X is the camera zoom: 100% is the whole frame, 200% is twice as close, 50% is twice as far. Rotation tilts the camera: the scene in the frame turns the opposite way around the frame center.</string>
+    <string name="ui_scale_x_is_the_camera_zoom_100_is_th" formatted="false">Scale X is the camera zoom: 100% is the whole frame, 200% is twice as close, 50% is twice as far. Rotation tilts the camera: the scene in the frame turns the opposite way around the frame center.</string>
     <string name="ui_motion_keys">Motion keys</string>
     <string name="ui_put_the_playhead_at_the_start_and_ta">Put the playhead at the start and tap “◆ Add Key”. Go to another frame and change X, Y, Scale X or Rotation - a second key appears and the camera glides between them. Camera key diamonds can be moved on its timeline row.</string>
     <string name="ui_smooth_motion">Smooth motion</string>
@@ -3909,7 +3909,7 @@
     <string name="ui_texture_volume">Texture volume</string>
     <string name="ui_pressure_grain">Pressure → grain</string>
     <string name="ui_works_with_grainy_brushes_pencil_cha">Works with grainy brushes: pencil, charcoal, pastel, dry marker, gouache</string>
-    <string name="ui_pressure_transparency">Pressure → transparency: {}%</string>
+    <string name="ui_pressure_transparency" formatted="false">Pressure → transparency: {}%</string>
     <string name="ui_pressure_transparency_2">Pressure → transparency</string>
     <string name="ui_with_pressure_grain_how_much_texture">With «Pressure → grain»: how much texture stays at firm pressure («Pastel»). Without it: texture valleys are darker than the brush color («Gouache»)</string>
     <string name="ui_pen_only_the_lighter_the_pressure_th">Pen only: the lighter the pressure, the more transparent the stroke. 0 is off (the brushes keep their own values from the Brush Studio), 100 makes the lightest touch almost invisible. The brush sets thickness by pressure; this setting controls only transparency. The marker, Outline and eraser are not affected</string>
@@ -4224,7 +4224,7 @@
     <string name="ui_clean_copy">Clean copy</string>
     <string name="ui_cycle_3">Cycle ×3</string>
     <string name="ui_max_px"> · max {} px</string>
-    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up">{} / {} MB ({}%, ceiling {} MB · forms up to {} MB · Play up to {} MB{})</string>
+    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up" formatted="false">{} / {} MB ({}%, ceiling {} MB · forms up to {} MB · Play up to {} MB{})</string>
     <string name="ui_device_overheating">device overheating</string>
     <string name="ui_battery_saver">battery saver</string>
     <string name="ui_light_memory_profile">light memory profile</string>
@@ -4351,8 +4351,8 @@
     <string name="ui_no_picture_yet_drops_fall_load_a_png">No picture yet: drops fall. Load a PNG with a transparent background</string>
     <string name="ui_uniform_2">Uniform</string>
     <string name="ui_random">Random</string>
-    <string name="ui_picture_size">Picture size, %</string>
-    <string name="ui_size_spread">Size spread, %</string>
+    <string name="ui_picture_size" formatted="false">Picture size, %</string>
+    <string name="ui_size_spread" formatted="false">Size spread, %</string>
     <string name="ui_middle_tab_of_the_bottom_panel">middle tab of the bottom panel</string>
     <string name="ui_bottom_panel">bottom panel</string>
     <string name="ui_shared_track_layers">Shared track layers</string>
@@ -4378,11 +4378,23 @@
     <string name="ui_tap_select_frames_and_hold_each_draw">Tap Select frames and hold each drawing on the timeline. Hold again to uncheck it. Check the count and tap Apply group. Selected drawings share the settings. You can also target just the current frame or the entire track.</string>
     <string name="ui_loading_symbols">Loading symbols: {}/{}</string>
     <string name="ui_could_not_transform_the_selection_ch">Could not transform the selection. Check the layer size and available memory. Pixels are unchanged.</string>
-    <string name="ui_loading_symbols_2">Loading symbols: {}%</string>
+    <string name="ui_loading_symbols_2" formatted="false">Loading symbols: {}%</string>
     <string name="ui_to_all_frames_of_layer">To all frames of layer</string>
     <string name="ui_frame_layer">Frame layer {}</string>
     <string name="ui_the_effect_group_was_applied_to_the_">The effect group was applied to the entire frame timeline</string>
     <string name="ui_the_effect_group_was_applied_to_the__2">The effect group was applied to the whole frame</string>
     <string name="ui_do_not_apply_effects">Do not apply effects</string>
     <string name="ui_apply_effects">Apply effects</string>
+    <string name="ui_about">About</string>
+    <string name="ui_version">Version {}</string>
+    <string name="ui_unofficial_modified_version">Unofficial modified version</string>
+    <string name="ui_based_on_vibetoon_by_hochykvasik_and">Based on VibeToon by hochykvasik and wsplrt.</string>
+    <string name="ui_original_projects">Original projects</string>
+    <string name="ui_vibetoon_for_android">VibeToon for Android</string>
+    <string name="ui_vibetoon_for_windows">VibeToon for Windows</string>
+    <string name="ui_changes_in_this_version">Changes in this version</string>
+    <string name="ui_interface_and_save_improvements_by_k">Interface and save improvements by kraychyk.</string>
+    <string name="ui_license_and_notices">License and notices</string>
+    <string name="ui_the_original_license_and_third_party">The original license and third-party notices are preserved in the repository.</string>
+    <string name="ui_could_not_open_the_link">Could not open the link</string>
 </resources>

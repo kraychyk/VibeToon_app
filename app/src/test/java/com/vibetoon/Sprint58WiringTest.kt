@@ -52,6 +52,17 @@ class Sprint58WiringTest {
         assertTrue(script.contains("compare/main...\$GITHUB_SHA") && script.contains("--verify-tag") && script.contains("refusing to overwrite"))
     }
 
+    @Test fun forkBuildsRequireManualDispatchWhileUpstreamKeepsAutomation() {
+        val lines = src(".github/workflows/android-build.yml").lineSequence().toList()
+        val buildJob = lines.dropWhile { it != "  build:" }.drop(1)
+            .takeWhile { it.isBlank() || it.startsWith("    ") }
+        assertEquals(
+            "    if: github.repository == 'hochykvasik/VibeToon_app' || github.event_name == 'workflow_dispatch'",
+            buildJob.single { it.startsWith("    if:") }
+        )
+        assertTrue("manual builds remain available", lines.contains("  workflow_dispatch:"))
+    }
+
     @Test fun releaseNotesAndReadmeRemindAboutBackups() {
         val notes = src("docs/RELEASE_NOTES_RU.md")
         assertTrue(notes.contains(".tsproj") && notes.contains("Резервная копия вручную") && notes.contains("vibetoon-debug.apk"))

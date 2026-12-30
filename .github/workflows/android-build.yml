@@ -26,6 +26,8 @@ permissions:
 
 jobs:
   build:
+    # Fork builds are manual so publishing source cannot upload an APK.
+    if: github.repository == 'hochykvasik/VibeToon_app' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

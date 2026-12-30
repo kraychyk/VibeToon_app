@@ -4062,4 +4062,16 @@ Huawei: двойное касание стилуса|Huawei pen double tap
 Эффекты группы применены ко всему кадру|The effect group was applied to the whole frame
 Не применять эффекты|Do not apply effects
 Применять эффекты|Apply effects
+О приложении|About
+Версия {}|Version {}
+Неофициальная изменённая версия|Unofficial modified version
+На основе VibeToon авторов hochykvasik и wsplrt.|Based on VibeToon by hochykvasik and wsplrt.
+Исходные проекты|Original projects
+VibeToon для Android|VibeToon for Android
+VibeToon для Windows|VibeToon for Windows
+Доработки этой версии|Changes in this version
+Доработки интерфейса и сохранения подготовил kraychyk.|Interface and save improvements by kraychyk.
+Лицензия и уведомления|License and notices
+Исходная лицензия и уведомления о сторонних компонентах сохранены в репозитории.|The original license and third-party notices are preserved in the repository.
+Не удалось открыть ссылку|Could not open the link
 """

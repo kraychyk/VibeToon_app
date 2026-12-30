@@ -28,7 +28,7 @@ class Release042Test {
     private fun src(path: String): String = listOf(File(path), File("app/$path")).first { it.exists() }.readText()
     private fun kt(rel: String) = src("src/main/java/com/vibetoon/$rel")
     private fun res(path: String): Map<String, String> =
-        Regex("<string name=\"([a-z0-9_]+)\">(.*?)</string>").findAll(src("src/main/res/$path/strings.xml")).associate { it.groupValues[1] to it.groupValues[2] }
+        Regex("<string name=\"([a-z0-9_]+)\"[^>]*>(.*?)</string>").findAll(src("src/main/res/$path/strings.xml")).associate { it.groupValues[1] to it.groupValues[2] }
 
     // ------------------------------------------------------------------ Mesh: новая сетка = нетронутая текстура
 

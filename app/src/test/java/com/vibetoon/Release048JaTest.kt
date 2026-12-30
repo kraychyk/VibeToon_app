@@ -15,7 +15,7 @@ class Release048JaTest {
     private fun src(p: String) = file(p).readText()
 
     private fun res(dir: String): Map<String, String> =
-        Regex("""<string name="([^"]+)">(.*?)</string>""", RegexOption.DOT_MATCHES_ALL).findAll(src("src/main/res/$dir/strings.xml"))
+        Regex("""<string name="([^"]+)"[^>]*>(.*?)</string>""", RegexOption.DOT_MATCHES_ALL).findAll(src("src/main/res/$dir/strings.xml"))
             .associate { it.groupValues[1] to it.groupValues[2].replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&").replace("\\'", "'").replace("\\\"", "\"") }
 
     private fun isJa(c: Char): Boolean {

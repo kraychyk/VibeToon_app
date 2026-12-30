@@ -1,164 +1,101 @@
-# VibeToon
+# VibeToon - доработки kraychyk
 
-[Документация для пользователей, тестировщиков и разработчиков](docs/README.md).
+Неофициальная изменённая версия VibeToon для Android. Здесь собраны обновление интерфейса, исправления сохранения и уборка документации, подготовленные для предложения исходному проекту. Доработки ведёт [kraychyk](https://github.com/kraychyk).
 
-> **Бесплатное Android-приложение для 2D-анимации и рисования на планшетах и телефонах.**
-> *Free 2D animation and drawing app for Android tablets and phones.*
-> 
-[🇷🇺 Русский](#русский) · [🇬🇧 English](#english)
+> [!IMPORTANT]
+> **Перед установкой обязательно сделайте резервные копии всех своих проектов.** В текущей версии VibeToon откройте «Мои проекты» и для каждого проекта выберите «⋮» → «Резервная копия .tsproj». Сохраните архивы вне приложения и скопируйте их на компьютер. Отдельно сохраните исходные PSD.
+>
+> Убедитесь, что архивы открываются в прежней версии на отдельном устройстве или эмуляторе. Если хотя бы один проект не восстановился, отложите обновление. Не удаляйте рабочую версию и не очищайте её данные, даже если Android сообщает о несовпадении подписей.
 
----
-<a id="english"></a
+Исходные авторы VibeToon - [hochykvasik](https://github.com/hochykvasik) и [wsplrt](https://github.com/wsplrt).
 
-## About the Project
+- [Исходное приложение для Android](https://github.com/hochykvasik/VibeToon_app)
+- [Исходный порт для Windows](https://github.com/wsplrt/VibeToonPcPort)
 
-Hi! **VibeToon** is a personal project that I built and tested on my own. Android really missed a practical animation app with modern features like bones, onion skinning, symbols, and layer workflows, so I decided to make one myself.
+Эта версия ведётся независимо от исходных авторов. Их одобрение или участие в доработках не заявляется. Исходная история коммитов сохранена. [README исходного проекта](docs/UPSTREAM_README.md) оставлен для справки. В этой копии адаптированы две ссылки на исходные релизы и убраны пробелы в концах строк.
 
-----
-💙 Credits & Team
-While I handled the main development and art on my own, this project wouldn't have happened without the support of people close to me (I won't share real names):
+## Автору проекта перед слиянием
 
-**baked-ice** - huge thanks for sharing access to Claude and helping with AI tools, which made writing and debugging code much faster.
+Пожалуйста, повторите проверку на своём устройстве с копиями реальных проектов. Я проверял сборку на эмуляторе Android 15. Особенно важно проверить проекты, в которых раньше пропадали правки слоёв PSD.
 
-**Huggy** - a second tester on the project who helped catch bugs
+- [ ] На отдельном устройстве или эмуляторе восстановите проекты в прежней версии. Сохраните снимки нескольких кадров для сравнения. Установите новую сборку поверх прежней и проверьте, что все проекты открываются.
+- [ ] Сравните те же кадры. Проверьте пропорции холста, порядок и видимость слоёв, группы, маски, непрозрачность, ключевые кадры и звук.
+- [ ] На копии многослойного PSD измените несколько слоёв кистью и Liquify. Отмените и повторите мазок, переключите слой и поверните экран. Сохраните проект, полностью закройте приложение и откройте его снова. Проверьте и изменённые, и соседние слои.
+- [ ] Если появится сообщение «Проект не сохранён», оставьте редактор открытым. Устраните причину ошибки и нажмите «Повторить сохранение». Дождитесь успешной записи. До этого момента последние мазки могут оставаться только в памяти.
+- [ ] Экспортируйте результат в **новый** файл `.tsproj` и импортируйте его как отдельный проект. Сравните кадры и слои до и после импорта. У большого холста проверьте, что при повторном импорте он не уменьшается снова.
 
-**TikTok users** - thank you for the inspiration, great feature ideas, and support for the app on TikTok!
-----
+Если заметите расхождение, сохраните исходные архивы без изменений. Для разбора пригодятся модель устройства, версия Android, номер кадра, название слоя и шаги, после которых возникла ошибка.
 
-⚠️ **Please note:**
-I build this project **completely on my own, out of pure enthusiasm**, in my free time. It is **not** a big commercial studio product (like Procreate or Adobe). The app is **completely free**, so please keep in mind that there may be bugs or rough edges - I am doing everything I can on my own! (And yes I do use help of AI in coding)
+## Интерфейс
 
----
+| Галерея в тёмной теме | Создание проекта в светлой теме |
+| --- | --- |
+| ![Галерея проектов](docs/screenshots/dark-graphite-gallery.png) | ![Новый проект](docs/screenshots/light-indigo-new-project.png) |
 
-##  Key Features
+Снимки получены на объединённой версии до добавления окна «О приложении».
 
--  **Timeline & Frames:** flexible layer work, frame-by-frame animation, adjustable frame length (`1–48`), and convenient timeline controls.
--  **Onion Skinning:** view previous and next frames with customizable colors, opacity, and step settings.
--  **Bones & Rigging:** bone hierarchy, binding layers and symbols to bones for character movement.
--  **Symbols & Clips:** reusable elements with their own independent timeline.
--  **Raster, Vector & PSD:** stylus pressure support, fill tools, vector shapes, and drawing directly on PNG or layered PSD files.
--  **Reference Window:** a floating reference window to load sample images right over the canvas while drawing.
--  **Audio & Lip Sync:** audio tracks, audio scrubbing for timing lip sync, and mouth preset grid.
--  **Export:** export to MP4, MOV (with alpha), animated GIF, PNG sequence in ZIP, or PSD.
+## Что изменено
 
----
+### Сохранение и Liquify
 
-##  Built-In Tutorials
+После ошибки записи снимок Liquify остаётся в очереди до успешного сохранения. Добавлены повторная запись, защита прежних файлов при отказе и проверки точности цвета PNG.
 
-If you're a beginner, no worries! VibeToon includes **шnteractive tutorials and an app overview tour** that highlight buttons right on the screen and walk you through:
-- Frame-by-frame animation and onion skinning.
-- Binding layers and symbols to bones.
-- Mesh deformation, FX, and the reference window.
-and more
----
+При восстановлении из .tsproj приложение пропорционально уменьшает холст, если его длинная сторона превышает 4096 пикселей. Исходный PSD и файлы правок сохраняются в прежнем разрешении.
 
-## Installation
+### Интерфейс
 
-1. Go to the **[Releases](../../releases)** section on this GitHub page.
-2. Download the latest `vibetoon-debug.apk` (or release APK if available).
-3. Install the APK on your Android tablet or phone (allow installing from unknown sources in your device settings if needed).
+Обновлены галерея проектов, библиотека элементов, меню, панели и диалоги редактора. Светлая и тёмная темы и восемь цветовых акцентов приведены к общему оформлению.
 
-> ⚠️ **Before updating:** Always back up important projects as `.tsproj` (*Export -> Project*) and manually back up your settings before reinstalling or updating!
+### Документация
 
----
+Убраны сгенерированные отчёты по коммитам и служебные заметки для агентов. Инструкции для пользователей, тестировщиков и разработчиков сохранены и собраны в [оглавлении](docs/README.md).
 
-## Feedback, Bugs & Updates
+## Оформление форка
 
-Because I am the **only developer** working on this app, I can't answer every message right away or ship instant hotfixes.
+Ветка `fork/main` содержит окно «О приложении», информацию об авторах и настройки сборки. Эти изменения остаются в форке. Сборка запускается вручную через GitHub Actions. Готовый APK можно скачать на странице запуска.
 
--  **My TikTok:** `[@hochykvasik]`
--  **Found a bug or crash?** Feel free to DM me or leave a comment on TikTok (ideally with what happened or a screenshot).
--  **Updates:** Whenever I have free time and capacity, I will collect feedback and release updates with bug fixes and improvements!
+## Ветки
 
----
+Изменения разделены для рассмотрения автором.
 
-💙 *Thanks to everyone testing VibeToon, making animations, and supporting the project!*
+| Ветка | Содержимое |
+| --- | --- |
+| `fix/liquify-save-retry` | Сохранение, Liquify и импорт больших проектов |
+| `feat/editor-ui-refresh` | Интерфейс, темы и миниатюры проектов |
+| `docs/remove-agent-notes` | Уборка документации и новое оглавление |
 
+Сначала предлагается рассмотреть исправления сохранения. Решение о включении изменений принимает автор исходного проекта.
 
+## Проверки
 
+Прошли 3670 JVM-тестов и 16 проверок записи на Android 15. В редакторе проверены поворот экрана, повторное сохранение после отказа в доступе и восстановление проекта с 64 слоями PSD. В 52 циклах импорта и экспорта сохранились все 139 вложений тестовых проектов.
 
+[Отчёт о проверках](docs/FORK_VALIDATION.md) содержит хеш APK, результаты отдельных веток и ограничения.
 
+## Сборка
 
+Нужны JDK 17 и Android SDK. Из корня репозитория на Windows выполняется команда
 
+```powershell
+./gradlew.bat testDebugUnitTest assembleDebug
+```
 
+На Linux и macOS
 
-<br/>
+```sh
+./gradlew testDebugUnitTest assembleDebug
+```
 
+Команда для Linux и macOS приведена как инструкция. Здесь она не выполнялась. Дополнительные требования описаны в [инструкции по сборке](docs/BUILD_AND_RELEASE_RU.md), проверки записи - в [tools/android-checks](tools/android-checks/README.md).
 
+## Лицензия
 
+Сохранены [VibeToon Joint License 1.0](LICENSE), исходные сведения об авторских правах и [уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt). Условия использования определены этими файлами.
 
+## English summary
 
+This is an unofficial modified version of VibeToon for Android, maintained by [kraychyk](https://github.com/kraychyk). Changes cover the interface, Liquify save retries, PNG pixel accuracy and documentation.
 
+Based on VibeToon by [hochykvasik](https://github.com/hochykvasik) and [wsplrt](https://github.com/wsplrt). The original projects are [VibeToon for Android](https://github.com/hochykvasik/VibeToon_app) and [VibeToon for Windows](https://github.com/wsplrt/VibeToonPcPort). This fork is maintained independently. Upstream author approval is not claimed. Original history, license and third-party notices are preserved.
 
-
-
-<a id="русский"></a>
-#  VibeToon
-
-> **Бесплатное Android-приложение для 2D-анимации и рисования на планшетах и телефонах.**
-> Создано инди-разработчиком на энтузиазме в качестве альтернативы ToonSquid для Android.
-
----
-
-## О проекте
-
-Привет! **VibeToon** - это мой личный пет-проект, который я разрабатывала и тестировала самостоятельно. На Android очень не хватало удобного приложения для анимации с современным функционалом (скелетный риггинг, калька, символы, работа со слоями), поэтому я решила создать такое приложение сама.(Я использую помощь ИИ-агентов в коде)
-
-⚠️ **Важное примечание:** 
-Я делаю этот проект **на чистом энтузиазме**, в свободное время. Это не продукт большой коммерческой студии (вроде Procreate или Adobe). Приложение распространяется **абсолютно бесплатно**, поэтому прошу относиться с пониманием к возможным багам или мелким шероховатостям - я стараюсь делать всё, что в моих силах!
-
-💙 Благодарности и Команда 
-
-Хотя основную разработку и отрисовку я вела самостоятельно, этот проект не состоялся бы без поддержки близких людей (имена указывать не буду):
-
-- **baked-ice** - огромное спасибо за предоставленный доступ к Claude и помощь с AI-инструментами, благодаря которым удалось ускорить написание и отладку кода.
-
-- **Huggy** - второй тестировщик проекта, который помогал находить баги.
-
-- **Полльзователи Тик Тока** - спасибо за вдохновение, крутые идеи по функционалу и поддержку приложения в TikTok!
-  
----
-
-## Основные возможности
-
--  **Таймлайн и кадры:** гибка работа со слоями, покадровая анимация, настраиваемая длина кадров (от 1 до 48) и удобное управление.
--  **Калька (Onion Skinning):** продвинутый режим просмотра прошлых и будущих кадров с настройкой цвета, прозрачности и шага.
--  **Риггинг и кости:** создание иерархии костей, привязка слоев и символов к костям для быстрого перекладного персонажного движения.
--  **Символы и клипы:** превращение групп слоев в переиспользуемые элементы со своим независимым таймлайном.
--  **Растр, вектор и PSD:** рисование кистями с поддержкой силы нажатия стилуса, заливка, векторные формы, прямое рисование поверх PNG и многослойных PSD.
--  **Окно референса:** встроенный плавающий виджет для загрузки картинок-образцов прямо поверх холста во время рисования.
--  **Аудио и Липсинг:** поддержка аудиодорожек, Audio Scrubbing для попадания в артикуляцию и сетка пресетов рта.
--  **Экспорт:** сохранение в MP4, MOV (с альфа-каналом), анимированный GIF, секвенцию PNG в ZIP или PSD.
-
----
-
-##  Обучение внутри приложения
-
-Если вы новичок - не переживайте! Внутри VibeToon встроено **интерактивные туториалы и вводный тур**, которые подсвечивают кнопки прямо на рабочем экране и шаг за шагом объясняют:
-- Как пользоваться покадровой анимацией и калькой.
-- Как привязывать объекты и символы к костям.
-- Как работать с сеткой Mesh, эффектами (FX) и окном референса.
-и так далее
----
-
-##  Как установить
-
-1. Перейдите в раздел **[Releases](../../releases)** на этой странице GitHub.
-2. Скачайте свежий файл `vibetoon-debug.apk` (или `vibetoon-release.apk`).
-3. Установите APK на ваш Android-планшет или телефон (разрешите установку из сторонних источников в настройках устройства).
-
-> ⚠️ **Важно перед обновлением:** Если вы переустанавливаете приложение, всегда заранее сохраняйте важные проекты в файл `.tsproj` (*Экспорт -> Проект*) и делайте резервную копию настроек!
-
----
-
-##  Обратная связь, баги и обновления
-
-Так как я единственный разработчик этого приложения, у меня нет возможности быстро отвечать на кучу писем или мгновенно выпускать патчи. 
-
--  **Мой TikTok:** [@hochykvasik]
--  **Нашли ошибку или вылет?** Вы можете написать мне в личные сообщения или комментарии в TikTok (желательно с описанием проблемы или скриншотом). 
--  **Обновления:** По мере возможности и наличия свободного времени я буду собирать ваши отзывы и выпускать обновления с исправлениями багов и доработками!
-
----
-
-💙 *Спасибо всем, кто тестирует VibeToon, создает анимации и поддерживает проект!*
+The combined version has been tested on Windows and an Android emulator. Physical Android devices and Ubuntu CI have not been tested. See [the validation report](docs/FORK_VALIDATION.md) for scope and limits.

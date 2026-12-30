@@ -12,7 +12,7 @@ import java.io.File
 class I18nThemeTest {
     private fun keys(path: String): Map<String, String> {
         val f = listOf(File(path), File("app/$path")).first { it.exists() }
-        return Regex("<string name=\"([a-z0-9_]+)\">(.*?)</string>").findAll(f.readText()).associate { it.groupValues[1] to it.groupValues[2] }
+        return Regex("<string name=\"([a-z0-9_]+)\"[^>]*>(.*?)</string>").findAll(f.readText()).associate { it.groupValues[1] to it.groupValues[2] }
     }
 
     @Test fun russianAndEnglishHaveSameKeys() {

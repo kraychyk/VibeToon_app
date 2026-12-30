@@ -668,7 +668,7 @@
     <string name="ui_nodes">ノード：{}</string>
     <string name="ui_node">ノード {}</string>
     <string name="ui_double_tap_the_line_for_a_new_node_l">線をダブルタップで新しいノード、ノードを長押しで削除。ノードと赤（イン）/青（アウト）のハンドルをドラッグすると、S 字カーブ、バネ、減衰が作れます。時間 → 右、値 ↑ 上。</string>
-    <string name="ui_opacity">不透明度：{}%</string>
+    <string name="ui_opacity" formatted="false">不透明度：{}%</string>
     <string name="ui_red_is_the_previous_drawing_green_is">赤は前の絵、緑は次の絵です。コマのある画像レイヤーで使えます（「空のフレームを追加」ボタン）。</string>
     <string name="ui_selected">選択中：{}</string>
     <string name="ui_total_frames_up_to">総フレーム数（最大 {}）</string>
@@ -1047,16 +1047,16 @@
     <string name="ui_where_to_find_precipitation">降水の場所</string>
     <string name="ui_select_a_layer_open_properties_effec">レイヤーを選び、「プロパティ」→「エフェクト」を開いて「エフェクトライブラリ」をタップします。「降水」カードは「天候」グループにあります。</string>
     <string name="ui_type_and_motion">種類と動き</string>
-    <string name="ui_precipitation_type_is_rain_snow_or_h">「降水の種類」で雨・雪・雹を選びます。「速度、%」「量、%」「長さ、%」「風向き、°」で見た目を調整し、「不透明度、%」と「色」で色調を決めます。</string>
+    <string name="ui_precipitation_type_is_rain_snow_or_h" formatted="false">「降水の種類」で雨・雪・雹を選びます。「速度、%」「量、%」「長さ、%」「風向き、°」で見た目を調整し、「不透明度、%」と「色」で色調を決めます。</string>
     <string name="ui_first_parameter_of_the_precipitation">「降水」カードの最初のパラメータ</string>
     <string name="ui_pause_scrubbing_and_export_give_the_">一時停止・スクラブ・書き出しは同じ画面になります。降水は時間から計算されます。プレビューで負荷が高いときは粒子を2層の奥行きで描画し、書き出しは常に最高画質です。</string>
     <string name="ui_precipitation">降水</string>
     <string name="ui_precipitation_type">降水の種類</string>
-    <string name="ui_speed_2">速度、%</string>
-    <string name="ui_amount_2">量、%</string>
-    <string name="ui_length_2">長さ、%</string>
+    <string name="ui_speed_2" formatted="false">速度、%</string>
+    <string name="ui_amount_2" formatted="false">量、%</string>
+    <string name="ui_length_2" formatted="false">長さ、%</string>
     <string name="ui_wind">風向き、°</string>
-    <string name="ui_opacity_3">不透明度、%</string>
+    <string name="ui_opacity_3" formatted="false">不透明度、%</string>
     <string name="ui_rain">雨</string>
     <string name="ui_snow">雪</string>
     <string name="ui_hail">雹</string>
@@ -1256,7 +1256,7 @@
     <string name="ui_loop_without_keys_inner_animation_re">キーなしでループ（内部アニメーションを繰り返す）</string>
     <string name="ui_frame_1_hold">コマ 1（ホールド）</string>
     <string name="ui_looping">ループ中</string>
-    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer">フレーム（UI）：平均 {} / p95 {} ms · GL：{} ms · 遅延 {}% · レイヤー {}、画面外 {} · FX シザー {}、パス {}、キャッシュ {} · グループキャッシュ {} · 絵のキャッシュ {}%</string>
+    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer" formatted="false">フレーム（UI）：平均 {} / p95 {} ms · GL：{} ms · 遅延 {}% · レイヤー {}、画面外 {} · FX シザー {}、パス {}、キャッシュ {} · グループキャッシュ {} · 絵のキャッシュ {}%</string>
     <string name="ui_from_frame_hold">フレーム {} から「{}」（ホールド）</string>
     <string name="ui_markers_not_moved_layer_already_has_">マーカーを移動できません：レイヤー「{}」の移動先フレームにはすでに別の絵があります</string>
     <string name="ui_markers_mirrored_their_forms_swapped">マーカーを反転しました：形もマーカーと一緒に入れ替わりました</string>
@@ -1412,7 +1412,7 @@
     <string name="ui_sound_2">音声…</string>
     <string name="ui_could_not_add_sound_the_video_was_sa">音声を追加できませんでした：動画は音声なしで保存されました</string>
     <string name="ui_with_sound_aac_stereo_44_1_khz">音声あり：AAC、ステレオ 44.1 kHz</string>
-    <string name="ui_mixing_and_encoding_sound">音声をミックス・エンコード中：{}%</string>
+    <string name="ui_mixing_and_encoding_sound" formatted="false">音声をミックス・エンコード中：{}%</string>
     <string name="ui_imported_images_are_downscaled_to_th">読み込んだ画像はキャンバスの長辺（512〜2048 px）に縮小されます：メモリが減り、プロジェクトファイルも小さくなります。動画は変わりません</string>
     <string name="ui_tool_panel_shown">ツールパネルを表示しました</string>
     <string name="ui_tool_panel_hidden_tap_the_tool_again">ツールパネルを隠しました：もう一度ツールをタップすると戻ります</string>
@@ -1497,7 +1497,7 @@
     <string name="ui_the_node_s_handles_are_independent_e">ノードのハンドルを独立させました：それぞれ別々に動きます</string>
     <string name="ui_the_node_s_handles_are_linked_the_se">ノードのハンドルを連動させました：2 本目は再び 1 本目の反対側になります</string>
     <string name="ui_while_editing_a_symbol_main_scene_la">シンボルの編集中は、メインシーンのレイヤーがインスタンスに合わせて周囲に半透明で表示されます。選択できず、書き出されません</string>
-    <string name="ui_how_visible_the_main_scene_is_around">開いているシンボルの周囲のメインシーンの見え方（5〜100%）</string>
+    <string name="ui_how_visible_the_main_scene_is_around" formatted="false">開いているシンボルの周囲のメインシーンの見え方（5〜100%）</string>
     <string name="ui_video_as_symbol">動画をシンボルとして</string>
     <string name="ui_video_trimmed_to_frames_more_cannot_">動画を {} フレームに切り詰めました（一度にそれ以上は読み込めません）</string>
     <string name="ui_video_frames_imported_as_symbol_symb">動画（{} フレーム）をシンボル「シンボル {}」として読み込みました：ループ再生されます</string>
@@ -1765,8 +1765,8 @@
     <string name="ui_reset_guides">ガイドをリセット</string>
     <string name="ui_numeric_transform">数値で変形</string>
     <string name="ui_values_are_applied_on_top_of_the_box">値はピボットポイントを基準に枠の上に適用されます</string>
-    <string name="ui_width_2">幅、%</string>
-    <string name="ui_height_2">高さ、%</string>
+    <string name="ui_width_2" formatted="false">幅、%</string>
+    <string name="ui_height_2" formatted="false">高さ、%</string>
     <string name="ui_rotation_2">回転、°</string>
     <string name="ui_skew_x">傾斜 X、°</string>
     <string name="ui_skew_y">傾斜 Y、°</string>
@@ -1774,7 +1774,7 @@
     <string name="ui_offset_y_px">オフセット Y、px</string>
     <string name="ui_flip_horizontally">左右反転</string>
     <string name="ui_flip_vertically">上下反転</string>
-    <string name="ui_width_and_height_1_800_skew_below_85">幅と高さは 1〜800 %、傾斜は 85° 未満</string>
+    <string name="ui_width_and_height_1_800_skew_below_85" formatted="false">幅と高さは 1〜800 %、傾斜は 85° 未満</string>
     <string name="ui_stylus">スタイラス</string>
     <string name="ui_stylus_sensitivity">スタイラスの感度</string>
     <string name="ui_the_curve_maps_pen_pressure_horizont">カーブはペンの筆圧（横軸）をブラシの筆圧（縦軸）に対応付けます：対角線より上はやわらかく、下は硬くなります。ブラシと消しゴムに適用されます</string>
@@ -1786,8 +1786,8 @@
     <string name="ui_pressure_curve_graph">筆圧カーブのグラフ</string>
     <string name="ui_drag_a_node_tap_an_empty_spot_to_add">ノードをドラッグ。空いた場所をタップでノードを追加、ノードをダブルタップで削除</string>
     <string name="ui_draw_here_with_the_pen_to_test_press">ここにペンで描いて筆圧を試してください</string>
-    <string name="ui_pen_pressure_brush">ペンの筆圧：{} % → ブラシ：{} %</string>
-    <string name="ui_a_finger_or_a_pen_without_a_pressure">指や筆圧センサーのないペンは筆圧 100 % で描きます</string>
+    <string name="ui_pen_pressure_brush" formatted="false">ペンの筆圧：{} % → ブラシ：{} %</string>
+    <string name="ui_a_finger_or_a_pen_without_a_pressure" formatted="false">指や筆圧センサーのないペンは筆圧 100 % で描きます</string>
     <string name="ui_pen_tilt">ペンの傾き：{}°</string>
     <string name="ui_pen_tilt_no_data">ペンの傾き：データなし</string>
     <string name="ui_stabilization">手ブレ補正：{}</string>
@@ -2009,14 +2009,14 @@
     <string name="ui_thickness">太さ</string>
     <string name="ui_shading">陰影</string>
     <string name="ui_flat_nib">平筆</string>
-    <string name="ui_tilt_strength">傾きの強さ：{} %</string>
+    <string name="ui_tilt_strength" formatted="false">傾きの強さ：{} %</string>
     <string name="ui_tilt_strength_2">傾きの強さ</string>
     <string name="ui_thickness_a_tilted_pen_draws_wider_s">太さ：傾けたペンほど太く描きます。陰影：鉛筆を寝かせたように太く薄くなります。平筆：スタンプが平たくなり、ペンの向きに合わせて回転します。ブラシ、消しゴム、「均一」以外のベクターブラシで使えます</string>
     <string name="ui_no_tilt_sensor_the_brush_draws_uncha">傾きセンサーがありません：ブラシは変わらずに描きます</string>
     <string name="ui_pen_tilt_does_not_affect_the_brush_c">ペンの傾き {}°：ブラシに影響しません（下でモードを選んでください）</string>
     <string name="ui_pen_tilt_thickness">ペンの傾き {}° → 太さ ×{}</string>
-    <string name="ui_pen_tilt_shading_thickness_density">ペンの傾き {}° → 陰影：太さ ×{}、濃度 {} %</string>
-    <string name="ui_pen_tilt_stamp_flattened_to_and_turn">ペンの傾き {}° → スタンプを {} % に平たくし、ペンに合わせて回転</string>
+    <string name="ui_pen_tilt_shading_thickness_density" formatted="false">ペンの傾き {}° → 陰影：太さ ×{}、濃度 {} %</string>
+    <string name="ui_pen_tilt_stamp_flattened_to_and_turn" formatted="false">ペンの傾き {}° → スタンプを {} % に平たくし、ペンに合わせて回転</string>
     <string name="ui_uniform">均一</string>
     <string name="ui_by_pressure">筆圧</string>
     <string name="ui_ink">インク</string>
@@ -2039,9 +2039,9 @@
     <string name="ui_longest_duration_at_this_frame_rate">このフレームレートでの最大の長さ：{}</string>
     <string name="ui_import_and_export">読み込みと書き出し</string>
     <string name="ui_work_continues_in_the_background">バックグラウンドで処理を続けます</string>
-    <string name="ui_vibetoon_exporting">VibeToon：書き出し中 {} %</string>
+    <string name="ui_vibetoon_exporting" formatted="false">VibeToon：書き出し中 {} %</string>
     <string name="ui_vibetoon_exporting_2">VibeToon：書き出し中</string>
-    <string name="ui_vibetoon_importing">VibeToon：読み込み中 {} %</string>
+    <string name="ui_vibetoon_importing" formatted="false">VibeToon：読み込み中 {} %</string>
     <string name="ui_vibetoon_importing_2">VibeToon：読み込み中</string>
     <string name="ui_vibetoon_background_work">VibeToon：バックグラウンド処理</string>
     <string name="ui_preparing_frames">フレームを準備中</string>
@@ -2370,7 +2370,7 @@
     <string name="ui_vibetoon_export_cancelled">VibeToon：書き出しをキャンセルしました</string>
     <string name="ui_vibetoon_export_interrupted">VibeToon：書き出しが中断されました</string>
     <string name="ui_vibetoon_export_failed">VibeToon：書き出しに失敗しました</string>
-    <string name="ui_vibetoon_export_waiting">VibeToon：書き出し待機中 {} %</string>
+    <string name="ui_vibetoon_export_waiting" formatted="false">VibeToon：書き出し待機中 {} %</string>
     <string name="ui_vibetoon_export_waiting_2">VibeToon：書き出し待機中</string>
     <string name="ui_work_is_paused_return_to_vibetoon_to">処理は一時停止中 · VibeToon に戻ると続行します</string>
     <string name="ui_saved">保存しました：{}</string>
@@ -2612,12 +2612,12 @@
     <string name="ui_landscape">横向き</string>
     <string name="ui_portrait">縦向き</string>
     <string name="ui_canvas_preview">キャンバスのプレビュー</string>
-    <string name="ui_ui_scale">UI のスケール：{}%</string>
+    <string name="ui_ui_scale" formatted="false">UI のスケール：{}%</string>
     <string name="ui_ui_scale_2">UI のスケール</string>
-    <string name="ui_tablet_90_to_125">タブレット：90〜125%</string>
-    <string name="ui_phone_landscape_80_to_110">スマートフォン、横向き：80〜110%</string>
-    <string name="ui_phone_portrait_85_to_120">スマートフォン、縦向き：85〜120%</string>
-    <string name="ui_currently_applied_more_does_not_fit_">現在の適用値：{}%。これ以上はこの画面に収まりません</string>
+    <string name="ui_tablet_90_to_125" formatted="false">タブレット：90〜125%</string>
+    <string name="ui_phone_landscape_80_to_110" formatted="false">スマートフォン、横向き：80〜110%</string>
+    <string name="ui_phone_portrait_85_to_120" formatted="false">スマートフォン、縦向き：85〜120%</string>
+    <string name="ui_currently_applied_more_does_not_fit_" formatted="false">現在の適用値：{}%。これ以上はこの画面に収まりません</string>
     <string name="ui_hide_selection_frame_while_drawing">描画中は選択枠を隠す</string>
     <string name="ui_the_yellow_frame_of_the_selected_lay">ブラシか消しゴムがオンの間、選択中のレイヤーの黄色い枠を隠します。選択と履歴は変わりません</string>
     <string name="ui_lasso_selection">投げなわで選択</string>
@@ -2640,7 +2640,7 @@
     <string name="ui_finger_no_pressure_pressure_have_no_">指：筆圧なし。「筆圧 → …」は効果がありません。ストロークの両端は「入りの長さ」と「抜きの長さ」で細くなります</string>
     <string name="ui_needs_a_tip_image_choose_image_above">先端の画像が必要です：上の「画像を選択…」</string>
     <string name="ui_needs_a_pattern_image_choose_image_a">パターンの画像が必要です：上の「画像を選択…」</string>
-    <string name="ui_the_angle_shows_on_an_image_tip_a_sq">角度は画像の先端、四角、平たいスタンプ（縦横比 100% 未満）で表れます</string>
+    <string name="ui_the_angle_shows_on_an_image_tip_a_sq" formatted="false">角度は画像の先端、四角、平たいスタンプ（縦横比 100% 未満）で表れます</string>
     <string name="ui_works_together_with_sideways_positio">「横方向の位置」と一緒に働きます</string>
     <string name="ui_only_a_pen_has_pressure_no_effect_wi">筆圧があるのはペンのみです：指では効果がありません</string>
     <string name="ui_a_dual_brush_without_a_pattern_draws">パターンのないデュアルブラシは単色と同じように描きます：「パターンテクスチャ」タブで画像を選んでください</string>
@@ -2733,7 +2733,7 @@
     <string name="ui_reset_parameters">パラメーターをリセット</string>
     <string name="ui_liquify_pick_a_layer_and_drag_undo_a">ゆがみ：レイヤーを選んでドラッグします。ストロークは「元に戻す」ボタンで取り消せます</string>
     <string name="ui_overshoot_and_physics">オーバーシュートと物理</string>
-    <string name="ui_the_value_can_go_above_100_and_below">値は 100 % を超えたり 0 % を下回ったりできます：これがオーバーシュートと予備動作です。グリッドはパーセントで表示されます。「プリセット」タブには用意された形のグループがあり、「物理」には 2 つのキーの間のバウンス、エラスティック、バネ、振動があります：振幅、周波数、減衰はスライダーで設定し、キーを複製する必要はありません。</string>
+    <string name="ui_the_value_can_go_above_100_and_below" formatted="false">値は 100 % を超えたり 0 % を下回ったりできます：これがオーバーシュートと予備動作です。グリッドはパーセントで表示されます。「プリセット」タブには用意された形のグループがあり、「物理」には 2 つのキーの間のバウンス、エラスティック、バネ、振動があります：振幅、周波数、減衰はスライダーで設定し、キーを複製する必要はありません。</string>
     <string name="ui_on_a_wide_screen_the_graph_is_on_the">広い画面ではグラフが左、パラメーターが右に、スマートフォンの縦向きではパラメーターがグラフの下に表示されます。</string>
     <string name="ui_brush_eraser_fill_and_symmetry">ブラシ、消しゴム、塗りつぶし、対称</string>
     <string name="ui_tap_brush_on_the_left_panel_and_draw">左パネルの「ブラシ」をタップしてキャンバスに描きます。キャンバスの上に「ブラシパネル」が表示されます：サイズ、不透明度、硬さ、色の丸。レッスンは練習用プロジェクトで行うので、自由に描き散らして構いません。</string>
@@ -2846,7 +2846,7 @@
     <string name="ui_open_the_bezier_tab_a_physics_curve_">「ベジェ」タブを開いてください。物理カーブにはノードがないので「ノードに変換」をタップします</string>
     <string name="ui_open_the_graph_window_put_the_playhe">グラフウィンドウを開いてください：再生ヘッドをキー ◆ に置き（またはキーを選択）、タイムラインのツールバーの「カーブ（イージング）」をタップ（スマートフォンでは「その他」⋮ の中）</string>
     <string name="ui_graph_window">グラフウィンドウ</string>
-    <string name="ui_in_the_easing_curve_window_the_horiz">「イージングカーブ」ウィンドウでは、横軸はこのキーから次のキーまでの時間、縦軸は値です：0 % はこのキーの値、100 % は次のキーの値。グリッドはパーセントで表示されます。タブの上にはクイックシェイプがあり、タップするとすぐにカーブが変わります。すべて即座に適用され、「完了」はウィンドウを閉じるだけです。</string>
+    <string name="ui_in_the_easing_curve_window_the_horiz" formatted="false">「イージングカーブ」ウィンドウでは、横軸はこのキーから次のキーまでの時間、縦軸は値です：0 % はこのキーの値、100 % は次のキーの値。グリッドはパーセントで表示されます。タブの上にはクイックシェイプがあり、タップするとすぐにカーブが変わります。すべて即座に適用され、「完了」はウィンドウを閉じるだけです。</string>
     <string name="ui_graph_2">グラフ</string>
     <string name="ui_graph_window_on_the_left_or_at_the_t">グラフウィンドウ：左側または上部</string>
     <string name="ui_quick_shapes">クイックシェイプ</string>
@@ -2858,7 +2858,7 @@
     <string name="ui_x_and_y_fields">X と Y の欄</string>
     <string name="ui_graph_window_bezier_tab">グラフウィンドウ、「ベジェ」タブ</string>
     <string name="ui_overshoot_and_anticipation">オーバーシュートと予備動作</string>
-    <string name="ui_pull_the_blue_handle_above_100_the_m">青いハンドルを 100 % より上に引くと、動きが次のキーを行き過ぎて戻ります（オーバーシュート）。赤いハンドルを 0 % より下に引くと、始まりの前にためが入ります（予備動作）。クイックシェイプの上の行にオーバーシュートと予備動作がパーセントで表示されます。指がグラフに触れている間はウィンドウは動かず、離すとカーブ全体が見えるようにグリッドがなめらかに広がります。</string>
+    <string name="ui_pull_the_blue_handle_above_100_the_m" formatted="false">青いハンドルを 100 % より上に引くと、動きが次のキーを行き過ぎて戻ります（オーバーシュート）。赤いハンドルを 0 % より下に引くと、始まりの前にためが入ります（予備動作）。クイックシェイプの上の行にオーバーシュートと予備動作がパーセントで表示されます。指がグラフに触れている間はウィンドウは動かず、離すとカーブ全体が見えるようにグリッドがなめらかに広がります。</string>
     <string name="ui_overshoot_line">オーバーシュートの行</string>
     <string name="ui_graph_window_above_the_quick_shapes">グラフウィンドウ、クイックシェイプの上</string>
     <string name="ui_a_ready_made_overshoot_is_the_quick_">用意されたオーバーシュートはクイックシェイプの「終わりにオーバーシュート」です。</string>
@@ -3001,7 +3001,7 @@
     <string name="ui_layers_panel_on_the_clean_canvas">クリーンキャンバスの「レイヤー」パネル</string>
     <string name="ui_under_the_layer_list">レイヤー一覧の下</string>
     <string name="ui_full_screen_on_the_top_bar_hides_all">上部バーの「全画面」でエディターのすべてのパネルを隠します：キャンバスだけが残り、2 本指で自由に回転・ズームできます。絵全体を見るのにも、そのまま描くのにも便利です。スマートフォンではボタンは ⋮ メニューの中にあり、レッスンが点滅する矢印で示します。回転角度は上部ボタンの下に表示され、タップで0°に戻ります。</string>
-    <string name="ui_layers_opens_a_large_panel_every_lay">「レイヤー」で大きなパネルが開きます：各レイヤーにサムネイル、目、鍵、不透明度（%）があり、下に − と + 付きのスライダーと操作があります。「描画レイヤー」で空のレイヤーを追加し、隣の ⋮ メニューでベクターレイヤーとグループ（フォルダー）を追加します。スマートフォンの横向きでは、サイズと不透明度のスライダーが下部バーと同じ行に並びます。レッスンがパネルを開きます。</string>
+    <string name="ui_layers_opens_a_large_panel_every_lay" formatted="false">「レイヤー」で大きなパネルが開きます：各レイヤーにサムネイル、目、鍵、不透明度（%）があり、下に − と + 付きのスライダーと操作があります。「描画レイヤー」で空のレイヤーを追加し、隣の ⋮ メニューでベクターレイヤーとグループ（フォルダー）を追加します。スマートフォンの横向きでは、サイズと不透明度のスライダーが下部バーと同じ行に並びます。レッスンがパネルを開きます。</string>
     <string name="ui_the_simplify_bar_arrow_leaves_only_t">「単純化バー」の矢印で、下部にはブラシ、消しゴムの切り替え、色、終了だけが残り、キャンバスが広くなります。上向きの矢印でフルバーに戻ります。「描画を終了」でバーを隠し、クリーンキャンバスの通常の表示に戻ります。</string>
     <string name="ui_blending_alpha_lock_and_clip">描画モード、透明ピクセルをロック、クリップ</string>
     <string name="ui_under_the_layer_list_blend_mode_norm">レイヤー一覧の下：「描画モード」（通常、乗算、オーバーレイ、比較（暗）、比較（明）など）、「透明ピクセルをロック」：すでに描いた部分の上だけにブラシが塗ります。「クリッピング」：下のレイヤーの内側にだけレイヤーを表示します。先にレイヤーを選択してください。レッスンがレイヤーパネルを開きます。</string>
@@ -3056,7 +3056,7 @@
     <string name="ui_erase_2">消去</string>
     <string name="ui_rename_layer">レイヤー名を変更</string>
     <string name="ui_radial_and_eraser_gradient">放射と消しゴムのグラデーション</string>
-    <string name="ui_while_gradient_is_on_its_settings_sh">「グラデーション」がオンの間、下部バーの上に設定が表示されます。「線形」は触れた位置から離した位置まで色を伸ばします。「放射」：最初のタッチで中心、ドラッグで半径を決めます。「消去」は絵を 100% から 0% へ消し、やわらかく透明にフェードさせます。どのグラデーションも選択範囲の内側に収まります。レッスンがグラデーションをオンにします。</string>
+    <string name="ui_while_gradient_is_on_its_settings_sh" formatted="false">「グラデーション」がオンの間、下部バーの上に設定が表示されます。「線形」は触れた位置から離した位置まで色を伸ばします。「放射」：最初のタッチで中心、ドラッグで半径を決めます。「消去」は絵を 100% から 0% へ消し、やわらかく透明にフェードさせます。どのグラデーションも選択範囲の内側に収まります。レッスンがグラデーションをオンにします。</string>
     <string name="ui_row_above_the_bottom_drawing_bar">下部の描画バーの上の行</string>
     <string name="ui_gradient_settings_row">グラデーションの設定の行</string>
     <string name="ui_long_press_a_layer_row_in_the_layers">「レイヤー」パネルでレイヤーの行を長押しすると「レイヤー名」ウィンドウが開きます。新しい名前を入力して「完了」をタップすると、一覧と通常のレイヤータブで名前が変わります。名前の変更は独立した履歴のステップです：元に戻すで前の名前、やり直しで新しい名前になります。レッスンがパネルを開きます。</string>
@@ -3099,11 +3099,11 @@
     <string name="ui_image_png_jpeg">画像（PNG/JPEG）</string>
     <string name="ui_reference_below_layer">レイヤーの下に下絵</string>
     <string name="ui_a_new_layer_above_the_selected_one_t">選択中のレイヤーの上に新しいレイヤー：画像はキャンバスに収まり、「変形」の枠で配置します</string>
-    <string name="ui_a_pose_reference_below_the_selected_">選択中のレイヤーの下に不透明度 50% のポーズの下絵：上のレイヤーでなぞってください</string>
+    <string name="ui_a_pose_reference_below_the_selected_" formatted="false">選択中のレイヤーの下に不透明度 50% のポーズの下絵：上のレイヤーでなぞってください</string>
     <string name="ui_reference_is_below_the_layer_place_i">下絵「{}」はレイヤーの下にあります：「変形」の枠で配置し、上のレイヤーに描いてください</string>
     <string name="ui_image_fits_the_canvas_place_it_with_">画像「{}」はキャンバスに収まりました：「変形」の枠で配置してください</string>
     <string name="ui_image_and_reference">画像と下絵</string>
-    <string name="ui_the_menu_in_the_layers_panel_image_p">「レイヤー」パネルの ⋮ メニュー：「画像（PNG/JPEG）」はファイルを選択中のレイヤーの上に新しいレイヤーとして追加し、「レイヤーの下に下絵」はポーズをなぞれるよう不透明度 50% で下に置きます。画像はキャンバスに収まり、すぐに「変形」がオンになります：シャープさを失わずに枠で移動、拡大縮小、回転できます。1 回の「元に戻す」で挿入を取り消せます。</string>
+    <string name="ui_the_menu_in_the_layers_panel_image_p" formatted="false">「レイヤー」パネルの ⋮ メニュー：「画像（PNG/JPEG）」はファイルを選択中のレイヤーの上に新しいレイヤーとして追加し、「レイヤーの下に下絵」はポーズをなぞれるよう不透明度 50% で下に置きます。画像はキャンバスに収まり、すぐに「変形」がオンになります：シャープさを失わずに枠で移動、拡大縮小、回転できます。1 回の「元に戻す」で挿入を取り消せます。</string>
     <string name="ui_layers_panel_on_the_clean_canvas_men">クリーンキャンバスの「レイヤー」パネル、⋮ メニュー</string>
     <string name="ui_brush_was_imported_without_its_textu_2">ブラシ「{}」はテクスチャなしで読み込まれました：テクスチャは QR コードにもこのデバイスにもないため、スタンプは丸になります。テクスチャを入手するには、このブラシの .vtbrush パッケージを読み込んでください</string>
     <string name="ui_no_pressure">筆圧なし</string>
@@ -3155,9 +3155,9 @@
     <string name="ui_top_bar_next_to_undo_when_a_bone_is_">上部バー、「元に戻す」の横（ボーンを選択しているとき）</string>
     <string name="ui_right_panel_layers">右パネル「レイヤー」</string>
     <string name="ui_playback_resolution">再生時の解像度</string>
-    <string name="ui_during_play_the_frame_is_drawn_into_">再生中はフレームを縮小バッファに描画して画面に拡大表示します。大きなキャンバスや非力な端末でもなめらかです。「自動」は再生が遅れたときだけ 75% や 50% に下げます。一時停止・描画・書き出しは常に 100%</string>
+    <string name="ui_during_play_the_frame_is_drawn_into_" formatted="false">再生中はフレームを縮小バッファに描画して画面に拡大表示します。大きなキャンバスや非力な端末でもなめらかです。「自動」は再生が遅れたときだけ 75% や 50% に下げます。一時停止・描画・書き出しは常に 100%</string>
     <string name="ui_smooth_play_playback_resolution">なめらかな再生：再生時の解像度</string>
-    <string name="ui_each_drawing_goes_into_gpu_memory_on">再生中、各絵は GPU メモリに一度だけ読み込まれるため、コマを増やしても再生は重くなりません。それでもカクつく場合は「設定」の「一般」タブで「再生時の解像度」を使います。「自動」（既定）は再生が遅れたときだけ 75% や 50% に下げます。一時停止・描画・書き出しは常に 100% です。</string>
+    <string name="ui_each_drawing_goes_into_gpu_memory_on" formatted="false">再生中、各絵は GPU メモリに一度だけ読み込まれるため、コマを増やしても再生は重くなりません。それでもカクつく場合は「設定」の「一般」タブで「再生時の解像度」を使います。「自動」（既定）は再生が遅れたときだけ 75% や 50% に下げます。一時停止・描画・書き出しは常に 100% です。</string>
     <string name="ui_the_layer_isn_t_ready_for_drawing_st">レイヤーはまだ描画できません。ストロークを取り消しました。もう一度お試しください</string>
     <string name="ui_the_archive_contains_several_project">アーカイブに複数のプロジェクトが含まれています。展開して、プロジェクト（.tsproj）を1つずつ読み込んでください</string>
     <string name="ui_the_file_is_empty_it_probably_didn_t">ファイルが空です。メッセンジャーやクラウドからのダウンロードが完了していない可能性があります。ダウンロード完了後にもう一度読み込んでください</string>
@@ -3200,7 +3200,7 @@
     <string name="ui_merge_and_lose_the_animation_undo_re">アニメーションを失って結合（Undoで戻せます）</string>
     <string name="ui_frame_baked_into_the_new_layer_the_s">フレームを新しいレイヤー「{}」に焼き込みました。元のレイヤーは非表示ですが変更されていません。アニメーションと他のフレームは保持されます（Undoでコピーを削除）</string>
     <string name="ui_layers_merged_these_layers_cannot_be">結合したレイヤー：{}。これらのレイヤーは下のレイヤーのピクセルに結合できないため、アニメーションは現在のフレームで固定されました（Undoでレイヤーを戻せます）</string>
-    <string name="ui_play_is_heavy_for_this_device_the_pr">この端末では再生が重いため、プレビューを50%に下げました。一時停止とエクスポートは元の品質のままです。軽くするには：「現在のシーンのみ再生」（「シーン」ウィンドウ）、エフェクト付きレイヤーを減らす、オニオンスキンの「再生中は軽量表示」</string>
+    <string name="ui_play_is_heavy_for_this_device_the_pr" formatted="false">この端末では再生が重いため、プレビューを50%に下げました。一時停止とエクスポートは元の品質のままです。軽くするには：「現在のシーンのみ再生」（「シーン」ウィンドウ）、エフェクト付きレイヤーを減らす、オニオンスキンの「再生中は軽量表示」</string>
     <string name="ui_play_still_lags_even_with_a_reduced_">「再生時の解像度」を下げても再生が遅れています。一時停止とエクスポートは元の品質のままです。軽くするには：「現在のシーンのみ再生」（「シーン」ウィンドウ）、エフェクト付きレイヤーを減らす、オニオンスキンの「再生中は軽量表示」</string>
     <string name="ui_pull_up_following_drawings_when_shor">短くしたら後ろの絵を詰める</string>
     <string name="ui_when_a_drawing_of_a_frame_by_frame_l">コマ撮りレイヤーの絵を短くすると（「−」、枠のハンドル、グループ）、後ろの絵が空いたコマへ左に詰められ、絵どうしの間隔はそのまま残ります。オフ：以前のように空白の間隔が残ります。元に戻すで一度に戻せます</string>
@@ -3344,7 +3344,7 @@
     <string name="ui_a_physical_keyboard_is_needed_undo_r">物理キーボードが必要です。元に戻す、やり直し、断片のコピー・切り取り・貼り付けは Ctrl と組み合わせて使います。</string>
     <string name="ui_with_a_keyboard_ctrl_c_ctrl_x_ctrl_v">キーボード：Ctrl+C、Ctrl+X、Ctrl+V。</string>
     <string name="ui_above_the_canvas_when_fill_is_on">キャンバスの上、「塗りつぶし」がオンのとき</string>
-    <string name="ui_s_2">{} %/秒</string>
+    <string name="ui_s_2" formatted="false">{} %/秒</string>
     <string name="ui_font_library">フォントライブラリ</string>
     <string name="ui_as_a_block">ブロックで</string>
     <string name="ui_turn_on_path_brush_and_swipe_a_finge">「パスブラシ」をオンにして、指またはスタイラスでキャンバスをなぞります</string>
@@ -3405,11 +3405,11 @@
     <string name="ui_by_direction">方向に沿って</string>
     <string name="ui_in_a_line">直線状に</string>
     <string name="ui_shape_rotation">図形の回転、°</string>
-    <string name="ui_position_3">位置、%</string>
+    <string name="ui_position_3" formatted="false">位置、%</string>
     <string name="ui_a_semi_transparent_trail_of_previous">過去のフレームの半透明の残像（トゥイーンとコマ撮り）。「色付け」で残像に色を付けます</string>
     <string name="ui_appear">出現</string>
     <string name="ui_drawing_progress">描画プログレス</string>
-    <string name="ui_progress">進行度、%</string>
+    <string name="ui_progress" formatted="false">進行度、%</string>
     <string name="ui_path_and_time">パスと時間</string>
     <string name="ui_rainbow">虹</string>
     <string name="ui_duplicates_the_drawing_in_a_circle_r">絵を複製します：円状（放射状リピート、「角度」が弧）、直線状、波状、グリッド状。「位相」にキーを打つとコピーが流れます</string>
@@ -3439,7 +3439,7 @@
     <string name="ui_step_frames">間隔、フレーム</string>
     <string name="ui_sweep_width">スイープの幅</string>
     <string name="ui_width_px">幅、px</string>
-    <string name="ui_speed_s_2">速度、%/秒</string>
+    <string name="ui_speed_s_2" formatted="false">速度、%/秒</string>
     <string name="ui_group_selected_the_mesh_belongs_to_l">グループを選択中：メッシュはレイヤー「{}」にあります</string>
     <string name="ui_go_to_meshed_layer">メッシュのレイヤーへ</string>
     <string name="ui_choose_a_path_layer">「パス」レイヤーを選択</string>
@@ -3471,7 +3471,7 @@
     <string name="ui_choose_custom_path_and_turn_on_path_">「カスタムパス」を選び「パスブラシ」をオンにして、指かスタイラスでキャンバスに描きます。テキストが描いた線に沿います。ブラシがオンの間、キャンバスのタッチはパスを描くだけで、レイヤーは動かず他のレイヤーも選択されません。終点を始点の近くにするとパスが閉じ、「閉じる」で手動切り替えできます。</string>
     <string name="ui_text_on_a_path_is_selected_by_tappin">パス上のテキストは文字（またはその近く）をタップして選択します。大きなパスの内側の空白は、タップを下のレイヤーに通します。</string>
     <string name="ui_position_speed_and_anchor">位置、速度、アンカー</string>
-    <string name="ui_position_on_path_shifts_the_text_alo">「パス上の位置」はテキストをパスに沿ってパーセントで動かし、「パス上の速度」は再生中に自動で動かします（%/秒）。「アンカー」は行の「開始」「中央」「終了」。「文字ごと」は各文字を、「ブロックで」は行全体をパスに置きます。「接線に沿う」は文字を線に沿って回転し、「逆方向」はテキストを反対向きに流します。</string>
+    <string name="ui_position_on_path_shifts_the_text_alo" formatted="false">「パス上の位置」はテキストをパスに沿ってパーセントで動かし、「パス上の速度」は再生中に自動で動かします（%/秒）。「アンカー」は行の「開始」「中央」「終了」。「文字ごと」は各文字を、「ブロックで」は行全体をパスに置きます。「接線に沿う」は文字を線に沿って回転し、「逆方向」はテキストを反対向きに流します。</string>
     <string name="ui_text_parameter_keys">テキストパラメーターのキー</string>
     <string name="ui_under_arc_bend_position_on_path_and_">「円弧の曲げ」「パス上の位置」「シェイク」エフェクトのパラメーターの下に「◆ キーを追加」があります：現在のフレームにパラメーター値でキーを打ちます。「◇ キーを削除」で消せます。「編集するとこのフレームにキーが打たれます」は、そのパラメーターに既にキーがあり、編集がすぐキーになるという意味です。キーの間の値はトランスフォームと同じく滑らかに変わります。</string>
     <string name="ui_text_effects_are_grouped_appear_type">「テキストエフェクト」はグループに分かれています：「出現」（「タイプライター（1 文字ずつ）」「文字ランダマイザー」）、「数字と時間」（「カウンター / タイムコード」）、「モーション」（「シェイク」）、「形とパス」（「パスと輪郭に沿うテキスト」）、「フォントの太さ」（「フォントの太さ」）。カードをタップするとオンになり、パラメーターはカードの下にあります。エフェクトは重ねられます：例えばパス上のタイプライター。</string>
@@ -3482,7 +3482,7 @@
     <string name="ui_move_along_path_frame_echo_and_effec">「パスに沿って移動」「フレームエコー」とエフェクトのキー</string>
     <string name="ui_where_the_effects_are">エフェクトの場所</string>
     <string name="ui_select_a_layer_open_properties_effec_2">レイヤーを選び「プロパティ」→「エフェクト」を開き、「パスと時間」グループからエフェクトを追加します：「パスに沿って移動」「フレームエコー」「時間の量子化」。画像、描画、コマ撮りレイヤー、テキスト、PSD レイヤー、グループ、シンボルのインスタンスで使えます。</string>
-    <string name="ui_shape_is_circle_oval_rectangle_strai">「形状」は「円」「楕円」「長方形」「直線」「円弧」「カスタムパス」から選びます。レイヤーは今の位置から形に沿って動き、「位置、%」と「速度、%/秒」はキーでアニメーションできます。キャンバスの破線が軌跡で、「再生中にエフェクトの軌跡を表示」設定がオンなら再生中も見えます。</string>
+    <string name="ui_shape_is_circle_oval_rectangle_strai" formatted="false">「形状」は「円」「楕円」「長方形」「直線」「円弧」「カスタムパス」から選びます。レイヤーは今の位置から形に沿って動き、「位置、%」と「速度、%/秒」はキーでアニメーションできます。キャンバスの破線が軌跡で、「再生中にエフェクトの軌跡を表示」設定がオンなら再生中も見えます。</string>
     <string name="ui_the_effect_s_custom_path">エフェクトのカスタムパス</string>
     <string name="ui_tap_draw_path_and_draw_on_the_canvas">「パスを描く」をタップして指でキャンバスに描くと新しいパスレイヤーができ、レイヤーがそれに沿って動きます。描画中はキャンバスがレイヤーを動かしたり伸ばしたりせず、他のレイヤーも選択しません。うっかりタップしても描画は取り消されません。「描画をキャンセル」でオフ、「パスから外す」で取り付けを解除します。</string>
     <string name="ui_a_semi_transparent_trail_of_past_fra">過去のフレームの半透明の残像：「繰り返し数」「間隔、フレーム」「不透明度」「減衰」「色付け」。コマ撮りレイヤーのコピーはそのフレームの絵を表示します。グループと PSD レイヤーは中身全体をコピーし（グループ内 96 レイヤーまで）、中のボーン、メッシュ、リンクも過去のフレームのポーズを再現します。</string>
@@ -3574,7 +3574,7 @@
     <string name="ui_reverse_3">反転</string>
     <string name="ui_mirror_shape">形を反転</string>
     <string name="ui_reset_cycle_settings">サイクル設定をリセット</string>
-    <string name="ui_balance_50_is_a_symmetric_wave_lower">バランス 50 % は対称の波です。小さいと速く上がってゆっくり下がり、大きいとその逆です。位相のずれはサイクルのどこから動きが始まるかを決めます。</string>
+    <string name="ui_balance_50_is_a_symmetric_wave_lower" formatted="false">バランス 50 % は対称の波です。小さいと速く上がってゆっくり下がり、大きいとその逆です。位相のずれはサイクルのどこから動きが始まるかを決めます。</string>
     <string name="ui_with_a_phase_shift_or_reverse_the_mo">位相のずれや逆再生があると、動きはキーの値から始まりません。キーで値が飛びます。</string>
     <string name="ui_the_cycle_does_not_end_at_the_next_k">サイクルは次のキーの値で終わりません。そこで値が飛びます。</string>
     <string name="ui_key_properties">キーのプロパティ</string>
@@ -3586,7 +3586,7 @@
     <string name="ui_bezier_tab_under_the_x_and_y_fields_">「ベジェ」タブの X・Y 欄の下。「連動ハンドル」がオンのとき、なめらかな節点のもう一方のハンドルが一緒に回ります：折れのない S 字カーブになります。「なめらか」は節点のハンドルを一直線に、「コーナー」はハンドルを消して節点で鋭く折れ、「フラット」はハンドルを水平にして値が一瞬止まります（波の頂点）。</string>
     <string name="ui_smooth_is_available_for_inner_nodes_">「なめらか」は内側の節点にあります。両端の節点はハンドルだけ動かせます。</string>
     <string name="ui_cycle_settings">サイクルの設定</string>
-    <string name="ui_under_the_loop_mode_are_fine_setting">ループモードの下に細かな設定があります。「位相のずれ」は波の別の位置からサイクルを始めます――別レイヤーの同じ動きがそろわなくなります。「バランス」50 % は対称な波、小さいと速く上がってゆっくり下がり、大きいとその逆です。「反転」はサイクルを逆再生し、「形を反転」は波を裏返します。「サイクル設定をリセット」で元に戻ります。</string>
+    <string name="ui_under_the_loop_mode_are_fine_setting" formatted="false">ループモードの下に細かな設定があります。「位相のずれ」は波の別の位置からサイクルを始めます――別レイヤーの同じ動きがそろわなくなります。「バランス」50 % は対称な波、小さいと速く上がってゆっくり下がり、大きいとその逆です。「反転」はサイクルを逆再生し、「形を反転」は波を裏返します。「サイクル設定をリセット」で元に戻ります。</string>
     <string name="ui_if_the_motion_starts_or_ends_off_the">動きがキーの値から始まらない・終わらない場合、ウィンドウがジャンプを警告します。</string>
     <string name="ui_a_curve_for_each_property">プロパティごとのカーブ</string>
     <string name="ui_for_a_transform_key_chips_at_the_top">変形キーではウィンドウ上部にチップがあります：「すべてのプロパティ」「位置 X」「位置 Y」「回転」「スケール」「不透明度」。プロパティを選ぶとそのカーブだけが変わります――X はなめらかに、Y はバウンドで、それぞれ専用のグラフです。f(x) の印はそのプロパティに専用カーブがあることを示します。「すべてのプロパティ」はキーの共通カーブを編集します。</string>
@@ -3603,7 +3603,7 @@
     <string name="ui_frame_around_the_selection_inside_mo">選択範囲の枠：内側で移動、角と辺でサイズ変更、枠の上の丸で回転。「適用」または「キャンセル」。離れた場所に触れると新しい選択</string>
     <string name="ui_the_selection_is_empty_outline_a_sli">選択範囲が空です：少し大きめに囲むか、キャンバスを拡大してください</string>
     <string name="ui_cursor_circle_follows_pressure">カーソルの円を筆圧に合わせる</string>
-    <string name="ui_lighter_pressure_smaller_circle_hard">筆圧が弱いほど円は小さく、強いほど大きくなります（ブラシサイズの 30 %～100 %）。オフにすると円の大きさは一定です</string>
+    <string name="ui_lighter_pressure_smaller_circle_hard" formatted="false">筆圧が弱いほど円は小さく、強いほど大きくなります（ブラシサイズの 30 %～100 %）。オフにすると円の大きさは一定です</string>
     <string name="ui_layer_clip_frames">{} · レイヤーのクリップ：{}–{} フレーム</string>
     <string name="ui_protect_clips_from_accidental_touche">クリップを誤タッチから保護</string>
     <string name="ui_clip_edges_and_clip_moving_respond_o">レイヤーのクリップの端と移動は、指をその場で短く押し続けた後にだけ反応します（振動で通知）。素早いスワイプはタイムラインをスクロールし、長さは変わりません。オフ――横にドラッグするとすぐに端が動きます。縦スクロールではどちらの場合も長さは変わりません</string>
@@ -3613,7 +3613,7 @@
     <string name="ui_camera_position">カメラの位置</string>
     <string name="ui_select_the_camera_layer_in_the_list_">一覧でカメラレイヤーを選び、「プロパティ」タブで X と Y を変更します。カメラが右へ動くとフレーム内のシーンは左へ、上へ動くとシーンは下へ動きます。これで正しい動作です。シーンは止まっていて、視点が動いています。</string>
     <string name="ui_zoom_and_rotation">ズームと回転</string>
-    <string name="ui_scale_x_is_the_camera_zoom_100_is_th">Scale X はカメラのズームです。100% でフレーム全体、200% で2倍近く、50% で2倍遠くなります。Rotation はカメラを傾けます。フレーム内のシーンはフレーム中心を軸に逆方向へ回転します。</string>
+    <string name="ui_scale_x_is_the_camera_zoom_100_is_th" formatted="false">Scale X はカメラのズームです。100% でフレーム全体、200% で2倍近く、50% で2倍遠くなります。Rotation はカメラを傾けます。フレーム内のシーンはフレーム中心を軸に逆方向へ回転します。</string>
     <string name="ui_motion_keys">動きのキー</string>
     <string name="ui_put_the_playhead_at_the_start_and_ta">再生ヘッドを先頭に置いて「◆ Add Key」をタップします。別のフレームへ移動して X、Y、Scale X、Rotation のいずれかを変えると2つ目のキーができ、カメラがその間をなめらかに動きます。カメラのキーのひし形はタイムラインの行で動かせます。</string>
     <string name="ui_smooth_motion">動きのなめらかさ</string>
@@ -3909,7 +3909,7 @@
     <string name="ui_texture_volume">テクスチャの厚み</string>
     <string name="ui_pressure_grain">筆圧 → 粒子</string>
     <string name="ui_works_with_grainy_brushes_pencil_cha">粒子のあるブラシで有効：鉛筆、木炭、パステル、ドライマーカー、ガッシュ</string>
-    <string name="ui_pressure_transparency">筆圧 → 透明度：{}%</string>
+    <string name="ui_pressure_transparency" formatted="false">筆圧 → 透明度：{}%</string>
     <string name="ui_pressure_transparency_2">筆圧 → 透明度</string>
     <string name="ui_with_pressure_grain_how_much_texture">「筆圧 → 粒子」ありの場合：強い筆圧でどれだけテクスチャが残るか（「パステル」）。なしの場合：テクスチャのくぼみがブラシの色より濃くなります（「ガッシュ」）</string>
     <string name="ui_pen_only_the_lighter_the_pressure_th">ペンのみ：筆圧が弱いほどストロークが透明になります。0 はオフ（「ブラシスタジオ」の各ブラシの値はそのまま）、100 では最も軽いタッチがほとんど見えません。太さは筆圧に応じてブラシが決め、この設定は透明度だけを変えます。マーカー、「フチ」、消しゴムは変わりません</string>
@@ -4224,7 +4224,7 @@
     <string name="ui_clean_copy">クリーンコピー</string>
     <string name="ui_cycle_3">サイクル ×3</string>
     <string name="ui_max_px"> · 最大 {} px</string>
-    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up">{} / {} MB（{}%、上限 {} MB · フォーム最大 {} MB · 再生最大 {} MB{}）</string>
+    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up" formatted="false">{} / {} MB（{}%、上限 {} MB · フォーム最大 {} MB · 再生最大 {} MB{}）</string>
     <string name="ui_device_overheating">端末の発熱</string>
     <string name="ui_battery_saver">省電力モード</string>
     <string name="ui_light_memory_profile">軽量メモリプロファイル</string>
@@ -4351,8 +4351,8 @@
     <string name="ui_no_picture_yet_drops_fall_load_a_png">画像がないため雨粒が落ちます。透明背景の PNG を読み込んでください</string>
     <string name="ui_uniform_2">同じ</string>
     <string name="ui_random">ランダム</string>
-    <string name="ui_picture_size">画像のサイズ、%</string>
-    <string name="ui_size_spread">サイズのばらつき、%</string>
+    <string name="ui_picture_size" formatted="false">画像のサイズ、%</string>
+    <string name="ui_size_spread" formatted="false">サイズのばらつき、%</string>
     <string name="ui_middle_tab_of_the_bottom_panel">下部パネルの中央のタブ</string>
     <string name="ui_bottom_panel">下部パネル</string>
     <string name="ui_shared_track_layers">トラックの共有レイヤー</string>
@@ -4378,11 +4378,23 @@
     <string name="ui_tap_select_frames_and_hold_each_draw">フレームを選択をタップし、タイムラインで各作画を長押しします。再度長押しで選択を解除します。数を確認してグループを適用します。選んだ作画は設定を共有します。現在のフレームのみ、またはトラック全体にも適用できます。</string>
     <string name="ui_loading_symbols">シンボルを読み込み中：{}/{}</string>
     <string name="ui_could_not_transform_the_selection_ch">選択範囲を変形できません。レイヤーのサイズと空きメモリを確認してください。ピクセルは変更されていません。</string>
-    <string name="ui_loading_symbols_2">シンボルを読み込み中: {}%</string>
+    <string name="ui_loading_symbols_2" formatted="false">シンボルを読み込み中: {}%</string>
     <string name="ui_to_all_frames_of_layer">レイヤーの全フレーム</string>
     <string name="ui_frame_layer">フレームレイヤー {}</string>
     <string name="ui_the_effect_group_was_applied_to_the_">エフェクトグループをフレーム全体のタイムラインに適用しました</string>
     <string name="ui_the_effect_group_was_applied_to_the__2">エフェクトグループをフレーム全体に適用しました</string>
     <string name="ui_do_not_apply_effects">エフェクトを適用しない</string>
     <string name="ui_apply_effects">エフェクトを適用</string>
+    <string name="ui_about">このアプリについて</string>
+    <string name="ui_version">バージョン {}</string>
+    <string name="ui_unofficial_modified_version">非公式の改変版</string>
+    <string name="ui_based_on_vibetoon_by_hochykvasik_and">hochykvasik と wsplrt が制作した VibeToon を基にしています。</string>
+    <string name="ui_original_projects">元のプロジェクト</string>
+    <string name="ui_vibetoon_for_android">Android 版 VibeToon</string>
+    <string name="ui_vibetoon_for_windows">Windows 版 VibeToon</string>
+    <string name="ui_changes_in_this_version">このバージョンの変更</string>
+    <string name="ui_interface_and_save_improvements_by_k">インターフェースと保存機能の改善は kraychyk が行いました。</string>
+    <string name="ui_license_and_notices">ライセンスと告知</string>
+    <string name="ui_the_original_license_and_third_party">元のライセンスとサードパーティーの告知はリポジトリに保存されています。</string>
+    <string name="ui_could_not_open_the_link">リンクを開けませんでした</string>
 </resources>

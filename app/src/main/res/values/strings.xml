@@ -668,7 +668,7 @@
     <string name="ui_nodes">Узлов: {}</string>
     <string name="ui_node">Узел {}</string>
     <string name="ui_double_tap_the_line_for_a_new_node_l">Двойной тап по линии — новый узел, долгий тап по узлу — удалить. Тяните узел и красный (In) / синий (Out) усики: так делают S-образные кривые, пружины и затухание. Время → вправо, значение ↑ вверх.</string>
-    <string name="ui_opacity">Прозрачность: {}%</string>
+    <string name="ui_opacity" formatted="false">Прозрачность: {}%</string>
     <string name="ui_red_is_the_previous_drawing_green_is">Красный - предыдущий рисунок, зелёный - следующий. Работает на слое-картинке с кадрами (кнопка «Добавить пустой кадр»).</string>
     <string name="ui_selected">Выбрано: {}</string>
     <string name="ui_total_frames_up_to">Всего кадров (до {})</string>
@@ -1047,16 +1047,16 @@
     <string name="ui_where_to_find_precipitation">Где осадки</string>
     <string name="ui_select_a_layer_open_properties_effec">Выберите слой, откройте «Свойства» → «Эффекты» и нажмите «Библиотека эффектов»: карточка «Осадки» в группе «Погода».</string>
     <string name="ui_type_and_motion">Вид и движение</string>
-    <string name="ui_precipitation_type_is_rain_snow_or_h">«Тип осадков» - дождь, снег или град. «Скорость, %», «Количество, %», «Длина, %» и «Ветер, °» меняют картину; «Непрозрачность, %» и «Цвет» - тон.</string>
+    <string name="ui_precipitation_type_is_rain_snow_or_h" formatted="false">«Тип осадков» - дождь, снег или град. «Скорость, %», «Количество, %», «Длина, %» и «Ветер, °» меняют картину; «Непрозрачность, %» и «Цвет» - тон.</string>
     <string name="ui_first_parameter_of_the_precipitation">первый параметр карточки «Осадки»</string>
     <string name="ui_pause_scrubbing_and_export_give_the_">Пауза, протяжка и экспорт дают один и тот же кадр: осадки считаются по времени. В превью при нехватке ресурсов частицы рисуются в двух глубинах, экспорт - всегда полностью.</string>
     <string name="ui_precipitation">Осадки</string>
     <string name="ui_precipitation_type">Тип осадков</string>
-    <string name="ui_speed_2">Скорость, %</string>
-    <string name="ui_amount_2">Количество, %</string>
-    <string name="ui_length_2">Длина, %</string>
+    <string name="ui_speed_2" formatted="false">Скорость, %</string>
+    <string name="ui_amount_2" formatted="false">Количество, %</string>
+    <string name="ui_length_2" formatted="false">Длина, %</string>
     <string name="ui_wind">Ветер, °</string>
-    <string name="ui_opacity_3">Непрозрачность, %</string>
+    <string name="ui_opacity_3" formatted="false">Непрозрачность, %</string>
     <string name="ui_rain">Дождь</string>
     <string name="ui_snow">Снег</string>
     <string name="ui_hail">Град</string>
@@ -1256,7 +1256,7 @@
     <string name="ui_loop_without_keys_inner_animation_re">Цикл без ключей (внутренняя анимация по кругу)</string>
     <string name="ui_frame_1_hold">кадр 1 (Hold)</string>
     <string name="ui_looping">по кругу (цикл)</string>
-    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer">Кадр (UI): ср {} / p95 {} мс · GL: {} мс · медленных {}% · слоёв {}, вне экрана {} · FX в рамке {}, проходов {}, из кэша {} · групп из кэша {} · рисунков из кэша {}%</string>
+    <string name="ui_frame_ui_avg_p95_ms_gl_ms_slow_layer" formatted="false">Кадр (UI): ср {} / p95 {} мс · GL: {} мс · медленных {}% · слоёв {}, вне экрана {} · FX в рамке {}, проходов {}, из кэша {} · групп из кэша {} · рисунков из кэша {}%</string>
     <string name="ui_from_frame_hold">«{}» с кадра {} (Hold)</string>
     <string name="ui_markers_not_moved_layer_already_has_">Маркеры не сдвинуты: на целевом кадре слоя «{}» уже есть другой рисунок</string>
     <string name="ui_markers_mirrored_their_forms_swapped">Маркеры отзеркалены: формы поменялись местами вместе с ними</string>
@@ -1412,7 +1412,7 @@
     <string name="ui_sound_2">Звук…</string>
     <string name="ui_could_not_add_sound_the_video_was_sa">Звук добавить не удалось - видео сохранено без звука</string>
     <string name="ui_with_sound_aac_stereo_44_1_khz">Со звуком: AAC, стерео 44,1 кГц</string>
-    <string name="ui_mixing_and_encoding_sound">Кодирование и сведение звука: {}%</string>
+    <string name="ui_mixing_and_encoding_sound" formatted="false">Кодирование и сведение звука: {}%</string>
     <string name="ui_imported_images_are_downscaled_to_th">Картинки при импорте уменьшаются до длинной стороны холста (512-2048 px): меньше памяти и файлов проекта; видео не меняется</string>
     <string name="ui_tool_panel_shown">Панель инструмента показана</string>
     <string name="ui_tool_panel_hidden_tap_the_tool_again">Панель инструмента скрыта: тап по нему ещё раз вернёт её</string>
@@ -1497,7 +1497,7 @@
     <string name="ui_the_node_s_handles_are_independent_e">Ручки узла независимы: каждая двигается отдельно</string>
     <string name="ui_the_node_s_handles_are_linked_the_se">Ручки узла связаны: вторая снова напротив первой</string>
     <string name="ui_while_editing_a_symbol_main_scene_la">При редактировании символа слои главной сцены видны полупрозрачно вокруг него, выровненные по экземпляру; не выбираются и не экспортируются</string>
-    <string name="ui_how_visible_the_main_scene_is_around">Насколько видна главная сцена вокруг открытого символа (5-100%)</string>
+    <string name="ui_how_visible_the_main_scene_is_around" formatted="false">Насколько видна главная сцена вокруг открытого символа (5-100%)</string>
     <string name="ui_video_as_symbol">Видео как символ</string>
     <string name="ui_video_trimmed_to_frames_more_cannot_">Видео обрезано до {} кадров (больше за раз не импортируется)</string>
     <string name="ui_video_frames_imported_as_symbol_symb">Видео ({} кадров) импортировано как символ «Символ {}»: крутится по кругу</string>
@@ -1765,8 +1765,8 @@
     <string name="ui_reset_guides">Сбросить направляющие</string>
     <string name="ui_numeric_transform">Трансформация числами</string>
     <string name="ui_values_are_applied_on_top_of_the_box">Значения применяются поверх рамки относительно опорной точки</string>
-    <string name="ui_width_2">Ширина, %</string>
-    <string name="ui_height_2">Высота, %</string>
+    <string name="ui_width_2" formatted="false">Ширина, %</string>
+    <string name="ui_height_2" formatted="false">Высота, %</string>
     <string name="ui_rotation_2">Поворот, °</string>
     <string name="ui_skew_x">Наклон по X, °</string>
     <string name="ui_skew_y">Наклон по Y, °</string>
@@ -1774,7 +1774,7 @@
     <string name="ui_offset_y_px">Сдвиг по Y, px</string>
     <string name="ui_flip_horizontally">Отразить по горизонтали</string>
     <string name="ui_flip_vertically">Отразить по вертикали</string>
-    <string name="ui_width_and_height_1_800_skew_below_85">Ширина и высота 1–800 %, наклон меньше 85°</string>
+    <string name="ui_width_and_height_1_800_skew_below_85" formatted="false">Ширина и высота 1–800 %, наклон меньше 85°</string>
     <string name="ui_stylus">Стилус</string>
     <string name="ui_stylus_sensitivity">Чувствительность стилуса</string>
     <string name="ui_the_curve_maps_pen_pressure_horizont">Кривая переводит нажим пера (по горизонтали) в нажим кисти (по вертикали): выше диагонали - мягче, ниже - жёстче. Действует на кисть и ластик</string>
@@ -1786,8 +1786,8 @@
     <string name="ui_pressure_curve_graph">График кривой нажима</string>
     <string name="ui_drag_a_node_tap_an_empty_spot_to_add">Перетащите узел; коснитесь пустого места - новый узел; двойное касание узла - удалить</string>
     <string name="ui_draw_here_with_the_pen_to_test_press">Проведите пером здесь, чтобы проверить нажим</string>
-    <string name="ui_pen_pressure_brush">Нажим пера: {} % → кисть: {} %</string>
-    <string name="ui_a_finger_or_a_pen_without_a_pressure">Палец или перо без датчика нажима рисуют с нажимом 100 %</string>
+    <string name="ui_pen_pressure_brush" formatted="false">Нажим пера: {} % → кисть: {} %</string>
+    <string name="ui_a_finger_or_a_pen_without_a_pressure" formatted="false">Палец или перо без датчика нажима рисуют с нажимом 100 %</string>
     <string name="ui_pen_tilt">Наклон пера: {}°</string>
     <string name="ui_pen_tilt_no_data">Наклон пера: нет данных</string>
     <string name="ui_stabilization">Стабилизация: {}</string>
@@ -2009,14 +2009,14 @@
     <string name="ui_thickness">Толщина</string>
     <string name="ui_shading">Штриховка</string>
     <string name="ui_flat_nib">Плоское перо</string>
-    <string name="ui_tilt_strength">Сила наклона: {} %</string>
+    <string name="ui_tilt_strength" formatted="false">Сила наклона: {} %</string>
     <string name="ui_tilt_strength_2">Сила наклона</string>
     <string name="ui_thickness_a_tilted_pen_draws_wider_s">Толщина - наклонённое перо рисует шире; Штриховка - шире и прозрачнее, как карандаш боком; Плоское перо - штамп сплющивается и поворачивается по направлению пера. Действует на кисть, ластик и векторные кисти, кроме «Ровная»</string>
     <string name="ui_no_tilt_sensor_the_brush_draws_uncha">Датчика наклона нет: кисть рисует без изменений</string>
     <string name="ui_pen_tilt_does_not_affect_the_brush_c">Наклон пера {}°: не влияет на кисть (выберите режим ниже)</string>
     <string name="ui_pen_tilt_thickness">Наклон пера {}° → толщина ×{}</string>
-    <string name="ui_pen_tilt_shading_thickness_density">Наклон пера {}° → штриховка: толщина ×{}, плотность {} %</string>
-    <string name="ui_pen_tilt_stamp_flattened_to_and_turn">Наклон пера {}° → штамп сплющен до {} % и повёрнут по перу</string>
+    <string name="ui_pen_tilt_shading_thickness_density" formatted="false">Наклон пера {}° → штриховка: толщина ×{}, плотность {} %</string>
+    <string name="ui_pen_tilt_stamp_flattened_to_and_turn" formatted="false">Наклон пера {}° → штамп сплющен до {} % и повёрнут по перу</string>
     <string name="ui_uniform">Ровная</string>
     <string name="ui_by_pressure">По нажиму</string>
     <string name="ui_ink">Тушь</string>
@@ -2039,9 +2039,9 @@
     <string name="ui_longest_duration_at_this_frame_rate">Наибольшая длительность при этой частоте: {}</string>
     <string name="ui_import_and_export">Импорт и экспорт</string>
     <string name="ui_work_continues_in_the_background">Работа продолжается в фоне</string>
-    <string name="ui_vibetoon_exporting">VibeToon: экспорт {} %</string>
+    <string name="ui_vibetoon_exporting" formatted="false">VibeToon: экспорт {} %</string>
     <string name="ui_vibetoon_exporting_2">VibeToon: экспорт</string>
-    <string name="ui_vibetoon_importing">VibeToon: импорт {} %</string>
+    <string name="ui_vibetoon_importing" formatted="false">VibeToon: импорт {} %</string>
     <string name="ui_vibetoon_importing_2">VibeToon: импорт</string>
     <string name="ui_vibetoon_background_work">VibeToon: фоновая работа</string>
     <string name="ui_preparing_frames">Подготовка кадров</string>
@@ -2370,7 +2370,7 @@
     <string name="ui_vibetoon_export_cancelled">VibeToon: экспорт отменён</string>
     <string name="ui_vibetoon_export_interrupted">VibeToon: экспорт прерван</string>
     <string name="ui_vibetoon_export_failed">VibeToon: экспорт не удался</string>
-    <string name="ui_vibetoon_export_waiting">VibeToon: экспорт ждёт {} %</string>
+    <string name="ui_vibetoon_export_waiting" formatted="false">VibeToon: экспорт ждёт {} %</string>
     <string name="ui_vibetoon_export_waiting_2">VibeToon: экспорт ждёт</string>
     <string name="ui_work_is_paused_return_to_vibetoon_to">Работа приостановлена · вернитесь в VibeToon, чтобы продолжить</string>
     <string name="ui_saved">Сохранено: {}</string>
@@ -2612,12 +2612,12 @@
     <string name="ui_landscape">Ландшафт</string>
     <string name="ui_portrait">Портрет</string>
     <string name="ui_canvas_preview">Превью холста</string>
-    <string name="ui_ui_scale">Масштаб интерфейса: {}%</string>
+    <string name="ui_ui_scale" formatted="false">Масштаб интерфейса: {}%</string>
     <string name="ui_ui_scale_2">Масштаб интерфейса</string>
-    <string name="ui_tablet_90_to_125">Планшет: от 90 до 125%</string>
-    <string name="ui_phone_landscape_80_to_110">Телефон, ландшафт: от 80 до 110%</string>
-    <string name="ui_phone_portrait_85_to_120">Телефон, портрет: от 85 до 120%</string>
-    <string name="ui_currently_applied_more_does_not_fit_">Сейчас действует: {}% - больше не помещается на этом экране</string>
+    <string name="ui_tablet_90_to_125" formatted="false">Планшет: от 90 до 125%</string>
+    <string name="ui_phone_landscape_80_to_110" formatted="false">Телефон, ландшафт: от 80 до 110%</string>
+    <string name="ui_phone_portrait_85_to_120" formatted="false">Телефон, портрет: от 85 до 120%</string>
+    <string name="ui_currently_applied_more_does_not_fit_" formatted="false">Сейчас действует: {}% - больше не помещается на этом экране</string>
     <string name="ui_hide_selection_frame_while_drawing">Скрывать рамку выделения при рисовании</string>
     <string name="ui_the_yellow_frame_of_the_selected_lay">Жёлтая рамка выбранного слоя не мешает, пока выбрана кисть или ластик; выделение и история не меняются</string>
     <string name="ui_lasso_selection">Выбор лассо</string>
@@ -2640,7 +2640,7 @@
     <string name="ui_finger_no_pressure_pressure_have_no_">Палец: нажима нет - «Нажим → …» не действуют, концы штриха сужаются по «Длина начала» и «Длина конца»</string>
     <string name="ui_needs_a_tip_image_choose_image_above">Нужна картинка кончика: «Выбрать картинку…» выше</string>
     <string name="ui_needs_a_pattern_image_choose_image_a">Нужна картинка узора: «Выбрать картинку…» выше</string>
-    <string name="ui_the_angle_shows_on_an_image_tip_a_sq">Угол виден у кончика-картинки, квадрата или сплющенного штампа (Соотношение сторон меньше 100%)</string>
+    <string name="ui_the_angle_shows_on_an_image_tip_a_sq" formatted="false">Угол виден у кончика-картинки, квадрата или сплющенного штампа (Соотношение сторон меньше 100%)</string>
     <string name="ui_works_together_with_sideways_positio">Действует вместе с «Положение поперёк»</string>
     <string name="ui_only_a_pen_has_pressure_no_effect_wi">Нажим есть только у пера: пальцем не действует</string>
     <string name="ui_a_dual_brush_without_a_pattern_draws">Двойная кисть без узора рисует как моно: выберите картинку на вкладке «Текстура узора»</string>
@@ -2733,7 +2733,7 @@
     <string name="ui_reset_parameters">Сбросить параметры</string>
     <string name="ui_liquify_pick_a_layer_and_drag_undo_a">Liquify: выберите слой и проведите пальцем; мазок отменяется кнопкой Undo</string>
     <string name="ui_overshoot_and_physics">Перелёт и физика</string>
-    <string name="ui_the_value_can_go_above_100_and_below">Значение может уйти выше 100 % и ниже 0 % - это перелёт и замах, сетка подписана в процентах. Вкладка «Пресеты» - группы готовых форм, «Физика» - отскок, упругость, пружина и колебания между двумя ключами: амплитуда, частота и затухание настраиваются ползунками, ключи дублировать не нужно.</string>
+    <string name="ui_the_value_can_go_above_100_and_below" formatted="false">Значение может уйти выше 100 % и ниже 0 % - это перелёт и замах, сетка подписана в процентах. Вкладка «Пресеты» - группы готовых форм, «Физика» - отскок, упругость, пружина и колебания между двумя ключами: амплитуда, частота и затухание настраиваются ползунками, ключи дублировать не нужно.</string>
     <string name="ui_on_a_wide_screen_the_graph_is_on_the">На широком экране график слева, параметры справа; в портрете телефона параметры под графиком.</string>
     <string name="ui_brush_eraser_fill_and_symmetry">Кисть, ластик, заливка и симметрия</string>
     <string name="ui_tap_brush_on_the_left_panel_and_draw">Нажмите «Кисть» на левой панели и проведите по холсту. Над холстом появится «Панель кисти»: размер, непрозрачность, жёсткость и кружок цвета. Урок идёт в учебном проекте - холст можно смело пачкать.</string>
@@ -2846,7 +2846,7 @@
     <string name="ui_open_the_bezier_tab_a_physics_curve_">откройте вкладку «Безье»; у физической кривой узлов нет - нажмите «Превратить в узлы»</string>
     <string name="ui_open_the_graph_window_put_the_playhe">откройте окно графика: поставьте плейхед на ключ ◆ (или выделите ключи) и нажмите «Кривые (Easing)» на панели таймлайна (на телефоне - под «Ещё» ⋮)</string>
     <string name="ui_graph_window">Окно графика</string>
-    <string name="ui_in_the_easing_curve_window_the_horiz">В окне «Кривая плавности» по горизонтали - время от этого ключа до следующего, по вертикали - значение: 0 % - значение этого ключа, 100 % - следующего. Сетка подписана в процентах. Над вкладками - быстрые формы: касание сразу меняет кривую. Всё применяется сразу, «Готово» просто закрывает окно.</string>
+    <string name="ui_in_the_easing_curve_window_the_horiz" formatted="false">В окне «Кривая плавности» по горизонтали - время от этого ключа до следующего, по вертикали - значение: 0 % - значение этого ключа, 100 % - следующего. Сетка подписана в процентах. Над вкладками - быстрые формы: касание сразу меняет кривую. Всё применяется сразу, «Готово» просто закрывает окно.</string>
     <string name="ui_graph_2">График</string>
     <string name="ui_graph_window_on_the_left_or_at_the_t">окно графика: слева или сверху</string>
     <string name="ui_quick_shapes">Быстрые формы</string>
@@ -2858,7 +2858,7 @@
     <string name="ui_x_and_y_fields">Поля X и Y</string>
     <string name="ui_graph_window_bezier_tab">окно графика, вкладка «Безье»</string>
     <string name="ui_overshoot_and_anticipation">Перелёт и замах</string>
-    <string name="ui_pull_the_blue_handle_above_100_the_m">Потяните синий усик выше 100 % - движение проскочит следующий ключ и вернётся (перелёт); красный ниже 0 % - замах перед стартом. Строка над быстрыми формами показывает перелёт и замах в процентах. Пока палец на графике, окно стоит; после отпускания сетка плавно расширяется, и кривая видна целиком.</string>
+    <string name="ui_pull_the_blue_handle_above_100_the_m" formatted="false">Потяните синий усик выше 100 % - движение проскочит следующий ключ и вернётся (перелёт); красный ниже 0 % - замах перед стартом. Строка над быстрыми формами показывает перелёт и замах в процентах. Пока палец на графике, окно стоит; после отпускания сетка плавно расширяется, и кривая видна целиком.</string>
     <string name="ui_overshoot_line">Строка перелёта</string>
     <string name="ui_graph_window_above_the_quick_shapes">окно графика, над быстрыми формами</string>
     <string name="ui_a_ready_made_overshoot_is_the_quick_">Готовый перелёт - быстрая форма «Перелёт в конце».</string>
@@ -3056,7 +3056,7 @@
     <string name="ui_erase_2">Стирающий</string>
     <string name="ui_rename_layer">Переименовать слой</string>
     <string name="ui_radial_and_eraser_gradient">Радиальный и стирающий градиент</string>
-    <string name="ui_while_gradient_is_on_its_settings_sh">Пока включён «Градиент», над нижней панелью видны его настройки. «Линейный» ведёт цвет от точки касания к точке отпускания. «Радиальный»: первое касание ставит центр, протяжка задаёт радиус. «Стирающий» стирает рисунок от 100 % до 0 % - мягкий переход в прозрачность. Любой градиент остаётся внутри выделения. Урок включит градиент сам.</string>
+    <string name="ui_while_gradient_is_on_its_settings_sh" formatted="false">Пока включён «Градиент», над нижней панелью видны его настройки. «Линейный» ведёт цвет от точки касания к точке отпускания. «Радиальный»: первое касание ставит центр, протяжка задаёт радиус. «Стирающий» стирает рисунок от 100 % до 0 % - мягкий переход в прозрачность. Любой градиент остаётся внутри выделения. Урок включит градиент сам.</string>
     <string name="ui_row_above_the_bottom_drawing_bar">строка над нижней панелью рисования</string>
     <string name="ui_gradient_settings_row">строка настроек градиента</string>
     <string name="ui_long_press_a_layer_row_in_the_layers">Долго нажмите на строку слоя в панели «Слои»: откроется окно «Имя слоя». Введите новое название и нажмите Готово - имя сменится в списке и в обычной вкладке слоёв. Переименование - отдельный шаг истории: отмена возвращает прежнее имя, повтор - новое. Урок откроет панель сам.</string>
@@ -3099,11 +3099,11 @@
     <string name="ui_image_png_jpeg">Картинка (PNG/JPEG)</string>
     <string name="ui_reference_below_layer">Референс под слоем</string>
     <string name="ui_a_new_layer_above_the_selected_one_t">Новый слой над выбранным: картинка вписывается в холст, разместите её рамкой «Трансформ»</string>
-    <string name="ui_a_pose_reference_below_the_selected_">Образец позы под выбранным слоем, прозрачность 50%: обводите на слое выше</string>
+    <string name="ui_a_pose_reference_below_the_selected_" formatted="false">Образец позы под выбранным слоем, прозрачность 50%: обводите на слое выше</string>
     <string name="ui_reference_is_below_the_layer_place_i">Референс «{}» под слоем: разместите рамкой «Трансформ», рисуйте на слое выше</string>
     <string name="ui_image_fits_the_canvas_place_it_with_">Картинка «{}» вписана в холст: разместите её рамкой «Трансформ»</string>
     <string name="ui_image_and_reference">Картинка и референс</string>
-    <string name="ui_the_menu_in_the_layers_panel_image_p">Меню ⋮ в панели «Слои»: «Картинка (PNG/JPEG)» добавляет файл новым слоем над выбранным, «Референс под слоем» - под ним с прозрачностью 50 %, чтобы обводить позу. Картинка вписывается в холст, и сразу включается «Трансформ»: двигайте, масштабируйте и поворачивайте её рамкой без потери чёткости. Вставку убирает одно «Отменить».</string>
+    <string name="ui_the_menu_in_the_layers_panel_image_p" formatted="false">Меню ⋮ в панели «Слои»: «Картинка (PNG/JPEG)» добавляет файл новым слоем над выбранным, «Референс под слоем» - под ним с прозрачностью 50 %, чтобы обводить позу. Картинка вписывается в холст, и сразу включается «Трансформ»: двигайте, масштабируйте и поворачивайте её рамкой без потери чёткости. Вставку убирает одно «Отменить».</string>
     <string name="ui_layers_panel_on_the_clean_canvas_men">панель «Слои» на чистом холсте, меню ⋮</string>
     <string name="ui_brush_was_imported_without_its_textu_2">Кисть «{}» импортирована без текстуры: её нет в QR-коде и на этом устройстве, поэтому штамп круглый. Загрузите пакет .vtbrush с этой кистью, чтобы получить текстуру</string>
     <string name="ui_no_pressure">Без нажима</string>
@@ -3155,9 +3155,9 @@
     <string name="ui_top_bar_next_to_undo_when_a_bone_is_">верхняя панель, рядом с «Отменить» (когда выбрана кость)</string>
     <string name="ui_right_panel_layers">правая панель «Слои»</string>
     <string name="ui_playback_resolution">Разрешение при Play</string>
-    <string name="ui_during_play_the_frame_is_drawn_into_">Во время Play кадр рисуется в уменьшенный буфер и растягивается на экран - плавнее на больших холстах и слабых устройствах. «Авто» снижает до 75% и 50%, только если Play отстаёт. Пауза, рисование и экспорт - всегда 100%</string>
+    <string name="ui_during_play_the_frame_is_drawn_into_" formatted="false">Во время Play кадр рисуется в уменьшенный буфер и растягивается на экран - плавнее на больших холстах и слабых устройствах. «Авто» снижает до 75% и 50%, только если Play отстаёт. Пауза, рисование и экспорт - всегда 100%</string>
     <string name="ui_smooth_play_playback_resolution">Плавный Play: разрешение при Play</string>
-    <string name="ui_each_drawing_goes_into_gpu_memory_on">Каждый рисунок попадает в память GPU один раз за Play, поэтому новые кадры не тормозят проигрывание. Если Play всё же дёргается, в «Настройках» на вкладке «Общие» есть «Разрешение при Play»: «Авто» (по умолчанию) снижает до 75% и 50%, только если Play отстаёт. Пауза, рисование и экспорт всегда в 100%.</string>
+    <string name="ui_each_drawing_goes_into_gpu_memory_on" formatted="false">Каждый рисунок попадает в память GPU один раз за Play, поэтому новые кадры не тормозят проигрывание. Если Play всё же дёргается, в «Настройках» на вкладке «Общие» есть «Разрешение при Play»: «Авто» (по умолчанию) снижает до 75% и 50%, только если Play отстаёт. Пауза, рисование и экспорт всегда в 100%.</string>
     <string name="ui_the_layer_isn_t_ready_for_drawing_st">Слой не готов к рисованию: штрих отменён, повторите</string>
     <string name="ui_the_archive_contains_several_project">В архиве несколько проектов: распакуйте его и импортируйте каждый проект (.tsproj) отдельно</string>
     <string name="ui_the_file_is_empty_it_probably_didn_t">Файл пустой: похоже, он не докачался из мессенджера или облака. Дождитесь загрузки и повторите импорт</string>
@@ -3200,7 +3200,7 @@
     <string name="ui_merge_and_lose_the_animation_undo_re">Слить с потерей анимации (Undo вернёт)</string>
     <string name="ui_frame_baked_into_the_new_layer_the_s">Кадр запечён в новый слой «{}». Исходные слои скрыты, но не изменены: анимация и остальные кадры сохранены (Undo уберёт копию)</string>
     <string name="ui_layers_merged_these_layers_cannot_be">Слито слоёв: {}. Эти слои нельзя слить в пиксели нижнего, поэтому анимация застыла на текущем кадре (Undo вернёт слои)</string>
-    <string name="ui_play_is_heavy_for_this_device_the_pr">Play тяжёлый для этого устройства: показ снижен до 50%, пауза и экспорт - в полном качестве. Быстрее: «Воспроизводить только текущую сцену» (окно «Сцены»), меньше слоёв с эффектами, «Облегчённо при Play» у кальки</string>
+    <string name="ui_play_is_heavy_for_this_device_the_pr" formatted="false">Play тяжёлый для этого устройства: показ снижен до 50%, пауза и экспорт - в полном качестве. Быстрее: «Воспроизводить только текущую сцену» (окно «Сцены»), меньше слоёв с эффектами, «Облегчённо при Play» у кальки</string>
     <string name="ui_play_still_lags_even_with_a_reduced_">Play отстаёт даже при уменьшенном «Разрешении при Play»: пауза и экспорт - в полном качестве. Быстрее: «Воспроизводить только текущую сцену» (окно «Сцены»), меньше слоёв с эффектами, «Облегчённо при Play» у кальки</string>
     <string name="ui_pull_up_following_drawings_when_shor">Подтягивать следующие рисунки при укорочении</string>
     <string name="ui_when_a_drawing_of_a_frame_by_frame_l">Укоротили рисунок покадрового слоя («−», ручка рамки, группа) - следующие рисунки сдвигаются влево на освободившиеся кадры, промежутки между ними сохраняются. Выкл. - остаётся пустой промежуток, как раньше. Undo отменяет одним шагом</string>
@@ -3344,7 +3344,7 @@
     <string name="ui_a_physical_keyboard_is_needed_undo_r">Нужна физическая клавиатура. Отмена, повтор, копирование, вырезание и вставка фрагмента работают вместе с Ctrl.</string>
     <string name="ui_with_a_keyboard_ctrl_c_ctrl_x_ctrl_v">С клавиатурой: Ctrl+C, Ctrl+X, Ctrl+V.</string>
     <string name="ui_above_the_canvas_when_fill_is_on">над холстом, когда включена «Заливка»</string>
-    <string name="ui_s_2">{} %/с</string>
+    <string name="ui_s_2" formatted="false">{} %/с</string>
     <string name="ui_font_library">Библиотека шрифтов</string>
     <string name="ui_as_a_block">Блоком</string>
     <string name="ui_turn_on_path_brush_and_swipe_a_finge">Включите «Кисть пути» и проведите пальцем или стилусом по холсту</string>
@@ -3405,11 +3405,11 @@
     <string name="ui_by_direction">По направлению</string>
     <string name="ui_in_a_line">По прямой</string>
     <string name="ui_shape_rotation">Поворот фигуры, °</string>
-    <string name="ui_position_3">Положение, %</string>
+    <string name="ui_position_3" formatted="false">Положение, %</string>
     <string name="ui_a_semi_transparent_trail_of_previous">Полупрозрачный след прошлых кадров: твин и покадровая; «Тонировка» окрашивает след</string>
     <string name="ui_appear">Появление</string>
     <string name="ui_drawing_progress">Прогресс рисования</string>
-    <string name="ui_progress">Прогресс, %</string>
+    <string name="ui_progress" formatted="false">Прогресс, %</string>
     <string name="ui_path_and_time">Путь и время</string>
     <string name="ui_rainbow">Радуга</string>
     <string name="ui_duplicates_the_drawing_in_a_circle_r">Размножает рисунок: по кругу (радиальный повтор, «Угол» - дуга), по прямой, по волне или сеткой; ключи «Фазы» - копии бегут</string>
@@ -3439,7 +3439,7 @@
     <string name="ui_step_frames">Шаг, кадров</string>
     <string name="ui_sweep_width">Ширина блика</string>
     <string name="ui_width_px">Ширина, px</string>
-    <string name="ui_speed_s_2">Скорость, %/с</string>
+    <string name="ui_speed_s_2" formatted="false">Скорость, %/с</string>
     <string name="ui_group_selected_the_mesh_belongs_to_l">Выбрана группа: сетка - у слоя «{}»</string>
     <string name="ui_go_to_meshed_layer">К слою с сеткой</string>
     <string name="ui_choose_a_path_layer">Выбрать слой «Путь»</string>
@@ -3471,7 +3471,7 @@
     <string name="ui_choose_custom_path_and_turn_on_path_">Выберите «Свой путь» и включите «Кисть пути», затем проведите пальцем или стилусом по холсту: текст ляжет на нарисованную линию. Пока кисть включена, касания холста только рисуют путь: слой не двигается и другой слой не выбирается. Конец рядом с началом замыкает путь, «Замкнутый» переключает это вручную.</string>
     <string name="ui_text_on_a_path_is_selected_by_tappin">Текст на пути выбирается касанием по буквам (или рядом с ними): пустое место внутри большого пути пропускает касание к слоям под ним.</string>
     <string name="ui_position_speed_and_anchor">Положение, скорость и привязка</string>
-    <string name="ui_position_on_path_shifts_the_text_alo">«Положение на пути» сдвигает текст вдоль пути в процентах, «Скорость по пути» ведёт его сам при воспроизведении (%/с). «Привязка» - «Начало», «Центр» или «Конец» строки. «По буквам» ставит на путь каждую букву, «Блоком» - строку целиком; «По касательной» поворачивает буквы вдоль линии, «Обратное направление» пускает текст в другую сторону.</string>
+    <string name="ui_position_on_path_shifts_the_text_alo" formatted="false">«Положение на пути» сдвигает текст вдоль пути в процентах, «Скорость по пути» ведёт его сам при воспроизведении (%/с). «Привязка» - «Начало», «Центр» или «Конец» строки. «По буквам» ставит на путь каждую букву, «Блоком» - строку целиком; «По касательной» поворачивает буквы вдоль линии, «Обратное направление» пускает текст в другую сторону.</string>
     <string name="ui_text_parameter_keys">Ключи параметров текста</string>
     <string name="ui_under_arc_bend_position_on_path_and_">Под «Изгиб дуги», «Положение на пути» и параметрами эффекта «Тряска» есть «◆ Добавить ключ»: ключ на текущем кадре со значением параметра; «◇ Удалить ключ» убирает его. Подпись «Правка поставит ключ на этом кадре» значит, что у параметра уже есть ключи и любая правка сразу станет ключом. Между ключами значение меняется плавно, как у трансформации.</string>
     <string name="ui_text_effects_are_grouped_appear_type">«Эффекты текста» собраны в группы: «Появление» («Печать (по буквам)», «Рандомизатор символов»), «Числа и время» («Счётчик / таймкод»), «Движение» («Тряска»), «Форма и путь» («Текст по пути и контуру»), «Начертание» («Толщина шрифта»). Касание карточки включает эффект, его параметры - под карточкой. Эффекты складываются: например, печать по буквам на пути.</string>
@@ -3482,7 +3482,7 @@
     <string name="ui_move_along_path_frame_echo_and_effec">«Движение по пути», «Отголоски кадров» и ключи эффектов</string>
     <string name="ui_where_the_effects_are">Где эффекты</string>
     <string name="ui_select_a_layer_open_properties_effec_2">Выберите слой, откройте «Свойства» → «Эффекты» и добавьте эффект из группы «Путь и время»: «Движение по пути», «Отголоски кадров», «Квантование времени». Эффекты работают у картинок, рисунков и покадровых слоёв, текста, слоёв PSD, групп и экземпляров символов.</string>
-    <string name="ui_shape_is_circle_oval_rectangle_strai">«Фигура» - «Круг», «Овал», «Прямоугольник», «Прямая», «Дуга» или «Свой путь». Слой едет по фигуре от своего места, «Положение, %» и «Скорость, %/с» анимируются ключами. Пунктир на холсте показывает траекторию; в Play он виден, пока включена настройка «Траектории эффектов при воспроизведении».</string>
+    <string name="ui_shape_is_circle_oval_rectangle_strai" formatted="false">«Фигура» - «Круг», «Овал», «Прямоугольник», «Прямая», «Дуга» или «Свой путь». Слой едет по фигуре от своего места, «Положение, %» и «Скорость, %/с» анимируются ключами. Пунктир на холсте показывает траекторию; в Play он виден, пока включена настройка «Траектории эффектов при воспроизведении».</string>
     <string name="ui_the_effect_s_custom_path">Свой путь эффекта</string>
     <string name="ui_tap_draw_path_and_draw_on_the_canvas">Нажмите «Нарисовать путь» и проведите пальцем по холсту: появится новый слой пути, слой поедет по нему. Пока идёт рисование, холст не двигает и не растягивает слой и не выбирает другие слои; случайный тап не отменяет рисование. «Отменить рисование» выключает его, «Отцепить от пути» снимает прикрепление.</string>
     <string name="ui_a_semi_transparent_trail_of_past_fra">Полупрозрачный след прошлых кадров: «Повторов», «Шаг, кадров», «Непрозрачность», «Затухание» и «Тонировка». У покадрового слоя копия показывает рисунок своего кадра. У группы и слоя PSD копируется всё содержимое (до 96 слоёв в группе): кости, сетки и привязки внутри тоже повторяют позу прошлого кадра.</string>
@@ -3574,7 +3574,7 @@
     <string name="ui_reverse_3">Обратный ход</string>
     <string name="ui_mirror_shape">Отразить форму</string>
     <string name="ui_reset_cycle_settings">Сбросить настройки цикла</string>
-    <string name="ui_balance_50_is_a_symmetric_wave_lower">Баланс 50 % - симметричная волна; меньше - быстрый подъём и медленный спад, больше - наоборот. Сдвиг фазы - с какого места цикла начинается движение.</string>
+    <string name="ui_balance_50_is_a_symmetric_wave_lower" formatted="false">Баланс 50 % - симметричная волна; меньше - быстрый подъём и медленный спад, больше - наоборот. Сдвиг фазы - с какого места цикла начинается движение.</string>
     <string name="ui_with_a_phase_shift_or_reverse_the_mo">Со сдвигом фазы или обратным ходом движение начинается не со значения ключа: на ключе будет скачок.</string>
     <string name="ui_the_cycle_does_not_end_at_the_next_k">Цикл заканчивается не на значении следующего ключа: на нём значение перескочит.</string>
     <string name="ui_key_properties">Свойства ключа</string>
@@ -3586,7 +3586,7 @@
     <string name="ui_bezier_tab_under_the_x_and_y_fields_">Вкладка «Безье», под полями X и Y. Когда включены «Связанные усики», второй усик гладкого узла поворачивается вслед за первым: S-кривая без излома. «Сгладить» ставит усики узла на одну прямую, «Острый угол» убирает их - в узле резкий излом, «Ровно» кладёт их горизонтально - значение на миг замирает (пик волны).</string>
     <string name="ui_smooth_is_available_for_inner_nodes_">«Сгладить» есть у внутренних узлов; у крайних узлов тянутся только усики.</string>
     <string name="ui_cycle_settings">Настройка цикла</string>
-    <string name="ui_under_the_loop_mode_are_fine_setting">Под режимом цикла - тонкая настройка. «Сдвиг фазы» начинает цикл с другого места волны - одинаковые движения разных слоёв не совпадают. «Баланс» 50 % - симметричная волна; меньше - быстрый подъём и медленный спад, больше - наоборот. «Обратный ход» проигрывает цикл назад, «Отразить форму» переворачивает волну. «Сбросить настройки цикла» вернёт как было.</string>
+    <string name="ui_under_the_loop_mode_are_fine_setting" formatted="false">Под режимом цикла - тонкая настройка. «Сдвиг фазы» начинает цикл с другого места волны - одинаковые движения разных слоёв не совпадают. «Баланс» 50 % - симметричная волна; меньше - быстрый подъём и медленный спад, больше - наоборот. «Обратный ход» проигрывает цикл назад, «Отразить форму» переворачивает волну. «Сбросить настройки цикла» вернёт как было.</string>
     <string name="ui_if_the_motion_starts_or_ends_off_the">Если движение начнётся или закончится не на значении ключа, окно предупредит о скачке.</string>
     <string name="ui_a_curve_for_each_property">Кривая каждого свойства</string>
     <string name="ui_for_a_transform_key_chips_at_the_top">У ключа трансформации вверху окна - чипы «Все свойства», «Положение X», «Положение Y», «Поворот», «Масштаб», «Прозрачность». Выберите свойство: кривая меняется только у него - X плавно, Y с отскоком, у каждого свой график. Отметка f(x) - у свойства своя кривая. «Все свойства» правят общую кривую ключа.</string>
@@ -3603,7 +3603,7 @@
     <string name="ui_frame_around_the_selection_inside_mo">Рамка по выделенному: внутри - перенос, углы и стороны - размер, кружок над рамкой - поворот; «Применить» или «Отмена». Касание вдали - новое выделение</string>
     <string name="ui_the_selection_is_empty_outline_a_sli">Выделение пустое: обведите область чуть крупнее или приблизьте холст</string>
     <string name="ui_cursor_circle_follows_pressure">Круг курсора по нажиму</string>
-    <string name="ui_lighter_pressure_smaller_circle_hard">Слабее нажим - меньше круг, сильнее - больше (от 30 % до полного размера кисти). Выключите, чтобы круг был всегда одного размера</string>
+    <string name="ui_lighter_pressure_smaller_circle_hard" formatted="false">Слабее нажим - меньше круг, сильнее - больше (от 30 % до полного размера кисти). Выключите, чтобы круг был всегда одного размера</string>
     <string name="ui_layer_clip_frames">{} · плашка слоя: кадры {}–{}</string>
     <string name="ui_protect_clips_from_accidental_touche">Защита плашек от случайного касания</string>
     <string name="ui_clip_edges_and_clip_moving_respond_o">Край и перенос плашки слоя - только после короткого удержания пальца на месте (отклик вибрацией); быстрый свайп листает таймлайн и длину не меняет. Выкл. - край тянется сразу горизонтальным сдвигом. Вертикальная прокрутка длину не меняет в обоих случаях</string>
@@ -3613,7 +3613,7 @@
     <string name="ui_camera_position">Положение камеры</string>
     <string name="ui_select_the_camera_layer_in_the_list_">Выберите слой камеры в списке и во вкладке «Свойства» измените X и Y. Камера едет вправо - сцена в кадре едет влево; вверх - сцена уходит вниз. Так и должно быть: сцена стоит, двигается взгляд.</string>
     <string name="ui_zoom_and_rotation">Приближение и поворот</string>
-    <string name="ui_scale_x_is_the_camera_zoom_100_is_th">Scale X - приближение камеры: 100% - весь кадр, 200% - вдвое ближе, 50% - вдвое дальше. Rotation наклоняет камеру: сцена в кадре поворачивается в обратную сторону вокруг центра кадра.</string>
+    <string name="ui_scale_x_is_the_camera_zoom_100_is_th" formatted="false">Scale X - приближение камеры: 100% - весь кадр, 200% - вдвое ближе, 50% - вдвое дальше. Rotation наклоняет камеру: сцена в кадре поворачивается в обратную сторону вокруг центра кадра.</string>
     <string name="ui_motion_keys">Ключи движения</string>
     <string name="ui_put_the_playhead_at_the_start_and_ta">Поставьте плейхед на начало и нажмите «◆ Add Key». Перейдите на другой кадр, измените X, Y, Scale X или Rotation - появится второй ключ, и камера плавно проедет между ними. Ромбы ключей камеры можно двигать на её строке таймлайна.</string>
     <string name="ui_smooth_motion">Плавность движения</string>
@@ -3909,7 +3909,7 @@
     <string name="ui_texture_volume">Объём текстуры</string>
     <string name="ui_pressure_grain">Нажим → зерно</string>
     <string name="ui_works_with_grainy_brushes_pencil_cha">Действует у кисти с зерном: карандаш, уголь, пастель, сухой маркер, гуашь</string>
-    <string name="ui_pressure_transparency">Нажим → прозрачность: {}%</string>
+    <string name="ui_pressure_transparency" formatted="false">Нажим → прозрачность: {}%</string>
     <string name="ui_pressure_transparency_2">Нажим → прозрачность</string>
     <string name="ui_with_pressure_grain_how_much_texture">С «Нажим → зерно»: сколько фактуры остаётся при сильном нажиме («Пастель»). Без него: впадины текстуры темнее цвета кисти («Гуашь»)</string>
     <string name="ui_pen_only_the_lighter_the_pressure_th">Только перо: чем слабее нажим, тем прозрачнее мазок. 0 - выключено (остаются значения самих кистей из «Студии кистей»), 100 - при самом лёгком касании мазок почти невидим. Толщину по нажиму задаёт кисть, эта настройка - только прозрачность. Маркер, «Обводка» и ластик не меняются</string>
@@ -4224,7 +4224,7 @@
     <string name="ui_clean_copy">Чистая копия</string>
     <string name="ui_cycle_3">Цикл ×3</string>
     <string name="ui_max_px"> · макс. {} px</string>
-    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up">{} / {} МБ ({}%, потолок {} МБ · формы до {} МБ · Play до {} МБ{})</string>
+    <string name="ui_mb_ceiling_mb_forms_up_to_mb_play_up" formatted="false">{} / {} МБ ({}%, потолок {} МБ · формы до {} МБ · Play до {} МБ{})</string>
     <string name="ui_device_overheating">нагрев устройства</string>
     <string name="ui_battery_saver">режим энергосбережения</string>
     <string name="ui_light_memory_profile">облегчённый профиль памяти</string>
@@ -4351,8 +4351,8 @@
     <string name="ui_no_picture_yet_drops_fall_load_a_png">Картинки нет: падают капли. Загрузите PNG с прозрачным фоном</string>
     <string name="ui_uniform_2">Одинаковый</string>
     <string name="ui_random">Разный</string>
-    <string name="ui_picture_size">Размер картинки, %</string>
-    <string name="ui_size_spread">Разброс размера, %</string>
+    <string name="ui_picture_size" formatted="false">Размер картинки, %</string>
+    <string name="ui_size_spread" formatted="false">Разброс размера, %</string>
     <string name="ui_middle_tab_of_the_bottom_panel">средняя вкладка нижнего окна</string>
     <string name="ui_bottom_panel">нижнее окно</string>
     <string name="ui_shared_track_layers">Общие слои трека</string>
@@ -4378,11 +4378,23 @@
     <string name="ui_tap_select_frames_and_hold_each_draw">Нажмите «Выбрать кадры» и по очереди зажмите нужные рисунки на таймлайне. Повторное зажатие снимает отметку. Проверьте количество и нажмите «Применить группу». Настройки общие для выбранных рисунков. Можно оставить только текущий кадр или выбрать все кадры трека.</string>
     <string name="ui_loading_symbols">Загрузка символов: {}/{}</string>
     <string name="ui_could_not_transform_the_selection_ch">Не удалось преобразовать выделение. Проверьте размер слоя и доступную память. Пиксели сохранены.</string>
-    <string name="ui_loading_symbols_2">Загрузка символов: {}%</string>
+    <string name="ui_loading_symbols_2" formatted="false">Загрузка символов: {}%</string>
     <string name="ui_to_all_frames_of_layer">На все кадры слоя</string>
     <string name="ui_frame_layer">Слой кадра {}</string>
     <string name="ui_the_effect_group_was_applied_to_the_">Эффекты группы применены ко всему таймлайну кадра</string>
     <string name="ui_the_effect_group_was_applied_to_the__2">Эффекты группы применены ко всему кадру</string>
     <string name="ui_do_not_apply_effects">Не применять эффекты</string>
     <string name="ui_apply_effects">Применять эффекты</string>
+    <string name="ui_about">О приложении</string>
+    <string name="ui_version">Версия {}</string>
+    <string name="ui_unofficial_modified_version">Неофициальная изменённая версия</string>
+    <string name="ui_based_on_vibetoon_by_hochykvasik_and">На основе VibeToon авторов hochykvasik и wsplrt.</string>
+    <string name="ui_original_projects">Исходные проекты</string>
+    <string name="ui_vibetoon_for_android">VibeToon для Android</string>
+    <string name="ui_vibetoon_for_windows">VibeToon для Windows</string>
+    <string name="ui_changes_in_this_version">Доработки этой версии</string>
+    <string name="ui_interface_and_save_improvements_by_k">Доработки интерфейса и сохранения подготовил kraychyk.</string>
+    <string name="ui_license_and_notices">Лицензия и уведомления</string>
+    <string name="ui_the_original_license_and_third_party">Исходная лицензия и уведомления о сторонних компонентах сохранены в репозитории.</string>
+    <string name="ui_could_not_open_the_link">Не удалось открыть ссылку</string>
 </resources>
