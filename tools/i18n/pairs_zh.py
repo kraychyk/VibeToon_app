@@ -4183,6 +4183,44 @@ Timeline thumbnail scale|时间轴缩略图比例
 Scales timeline thumbnails and row height proportionally, keeping the scroll position and touch targets|按比例放大或缩小时间轴缩略图和行高，保留滚动位置和触控区域
 Layer “{}” - choose what to carry over to the copy:|图层“{}”——选择要带到副本中的内容：
 Deformers and skinning (Mesh / Warp / Pins / Bones)|变形器和蒙皮（Mesh / 网格变形 / 图钉 / 骨骼）
+Search projects|搜索项目
+Newest first|最新优先
+Oldest first|最早优先
+Canvas format|画布格式
+Advanced settings|高级设置
+Check the size and frame rate|请检查尺寸和帧率
+Search elements|搜索元素
+No elements yet|暂无元素
+Try a different search.|请尝试其他搜索词。
+Save characters and objects here to reuse them across projects.|将角色和对象保存在这里，以便在不同项目中重复使用。
+Project library|项目库
+Add to project|添加到项目
+Canvas view|画布视图
+Project files and reusable elements. Tap an item to add it to the canvas.|项目文件和可重复使用的元素。点按项目即可添加到画布。
+Search files and elements|搜索文件和元素
+Create an element in Elements on the home screen.|在主屏幕的“元素”页面创建元素。
+Nothing here yet|这里还是空的
+Imported images, video and audio will appear here.|导入的图片、视频和音频将显示在这里。
+Organize your animation into scenes to navigate and export each part separately.|将动画分成场景，方便切换和单独导出。
+Your first scene|第一个场景
+The first scene will contain the current timeline. Drawings and keys are preserved.|第一个场景将包含当前时间轴。绘图和关键帧都会保留。
+Project scenes|项目场景
+Playback and export|播放与导出
+A child layer follows the movement, rotation and scale of its parent. Its own animation can be edited independently.|子图层会跟随父图层的移动、旋转和缩放。子图层自身的动画可单独编辑。
+No available layers|没有可用图层
+Select a layer and choose a parent to link their movement.|选择图层并指定父图层，即可关联它们的运动。
+Timing and FPS|时间与帧率
+Project parameters|项目参数
+Changing FPS preserves the duration in seconds.|更改帧率时会保持以秒计的时长。
+Changes on this tab apply immediately.|此页的更改会立即生效。
+Timeline behavior|时间轴行为
+Adjusts project length to the last drawing or layer.|根据最后一个绘图或图层调整项目长度。
+Shifts following drawings left while preserving the gaps between them.|将后续绘图向左移动，同时保留它们之间的间隔。
+Press and hold a clip before moving it or changing its length.|先长按片段，再移动或调整长度。
+Thumbnails and row heights scale together.|缩略图和行高会同步缩放。
+Symbols|元件
+New scene|新建场景
+Editing|编辑
 Keys Follow Folder|关键帧跟随文件夹
 Moving and stretching a folder also move its layers' keys. Off: keys stay on their frames, only the clips move|移动或拉伸文件夹时，同时移动其图层的关键帧。关闭：关键帧保持原位，只移动片段
 Duplicate folder|复制文件夹
@@ -4242,6 +4280,30 @@ ZH_BY_RU = r"""
 Откройте вкладку «Кадр» между «Слои» и «Свойства». Она видна только у покадрового слоя на существующем кадре. Здесь можно менять видимость, порядок, Clip, Blend и непрозрачность изолированных слоёв кадра; общие слои трека применяются ко всем кадрам.|打开“帧”标签，它位于“图层”和“属性”之间。只有在逐帧图层的有效帧上才会显示。这里可以修改帧内独立图层的可见性、顺序、Clip、Blend 和不透明度；轨道公共图层会应用到每一帧。
 Alpha|锁透明
 Clip|剪贴
+Видео и анимация|视频与动画
+Границы клипа|片段边界
+Границы клипа можно менять на таймлайне. Реверс доступен для звука и видео, цикл повторяет клип до конца проекта или сцены.|可在时间轴上调整片段边界。音频和视频支持倒放。循环会重复片段，直到项目或场景结束。
+Изображения|图像
+Кадр {}|第 {} 帧
+Начало: {}|起点：{}
+Новые слои|新图层
+Область обрезки|裁剪区域
+Организация сцены|场景组织
+Отображение|显示
+Параметры|参数
+Перемещение|移动
+Поведение|行为
+Показывать обводку|显示描边
+Положение|位置
+Порядок и объединение|顺序与合并
+Размер холста|画布尺寸
+Результат|输出摘要
+Рисование и анимация|绘画与动画
+Симметрия|对称
+Файлы проекта|项目文件
+Формат|格式
+Цветокоррекция применяется перед остальными эффектами и сохраняется в проекте.|色彩校正在其他效果之前应用，并随项目保存。
+Эффектов пока нет. Добавьте эффект из библиотеки.|尚无效果。请从库中添加效果。
 Свой|自定义
 Свой цвет осадков|自定义降水颜色
 Свой дождь|自定义雨
